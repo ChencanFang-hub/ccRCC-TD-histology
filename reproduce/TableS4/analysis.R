@@ -23,8 +23,9 @@ lp <- (d$TD-w$mean_TD)/w$SD_TD*w$beta_TD +
       (d$Angio26_model-w$mean_Angio26)/w$SD_Angio26*w$beta_Angio26
 d$combined <- ave((lp-w$mean_LP)/w$SD_LP, d$cohort, FUN=function(x) as.numeric(scale(x)))
 concordance_models <- function(data, predictors) {
-  s <- as.integer(factor(data$stratum))
-  blocks <- split(seq_len(nrow(data)), data$stratum)
+  strata <- factor(data$stratum, levels=c("Korea","Scotland","SORCE:A","SORCE:B","SORCE:C"))
+  s <- as.integer(strata)
+  blocks <- split(seq_len(nrow(data)), strata)
   y <- with(data,Surv(order24,event24))
   x <- as.matrix(data[,c("eligible","TD_z","Angio26","combined")])
   trial <- function(ix) {
