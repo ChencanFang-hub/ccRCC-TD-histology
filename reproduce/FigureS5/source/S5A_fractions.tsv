@@ -1,0 +1,40 @@
+display_name	major	readout	scale	truth	matching_theta_truth_definition	n_uncaptured_true_major	n_total	n	rho	threshold	passes	readout_zero_n	truth_zero_n	state
+ACKR1⁺ FBLN2⁺ venous-like endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.500023897312944	0.6	False	0	6	E1
+CEACAM1⁺ IGFBP5⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.442357706440104	0.6	False	0	34	E6
+CXCL12⁺ APLNR⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.327617203003251	0.6	False	0	7	E0
+MKI67⁺ CENPF⁺ cycling endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	-0.0882278707497756	0.6	False	0	19	E11
+DNASE1L3⁺ SPARCL1⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.302731203594131	0.6	False	0	6	E2
+EHD3⁺ ITGA8⁺ glomerular endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	-0.167626993332715	0.6	False	0	38	E5
+ESM1⁺ ANGPT2⁺ tip-like endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.495148386728506	0.6	False	0	8	E10
+F8⁺ SULF1⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.241938189394494	0.6	False	0	13	E3
+ICAM1⁺ EGR1⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.317952211755655	0.6	False	0	36	E9
+IGFBP3⁺ FBLN5⁺ arterial-like endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.195595075198695	0.6	False	0	12	E4
+LTBP4⁺ FGL2⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.0337102969404005	0.6	False	0	36	E7
+PGF⁺ CHST1⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.486671984483081	0.6	False	0	8	E8
+SEMA3G⁺ ENPP2⁺ endothelial cells	Endothelial cells	theta_within_major	counts	within_major	True	2	68	68	0.419157756418989	0.6	False	0	31	E12
+CXCL10⁺ ISG15⁺ macrophages	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.585738281080314	0.6	False	0	3	M7
+PCLAF⁺ UBE2C⁺ cycling myeloid cells	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.323398894915811	0.6	False	0	2	M9
+FOLR2⁺ SELENOP⁺ macrophages	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.64427224491354	0.6	True	0	0	M4
+GPR34⁺ A2M⁺ macrophages	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.624117265335725	0.6	True	0	1	M3
+LGMN⁺ PLIN2⁺ macrophages	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.689398494119399	0.6	True	0	2	M1
+NR4A3⁺ CD83⁺ macrophages	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.801733022865214	0.6	True	0	0	M5
+FCGR3A⁺ MTSS1⁺ non-classical monocytes	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.690269878230332	0.6	True	0	1	M0
+FCN1⁺ UPP1⁺ monocytes	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.425553031971087	0.6	False	0	2	M8
+S100A8⁺ THBS1⁺ classical monocytes	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.839752643432454	0.6	True	0	0	M2
+CLEC9A⁺ XCR1⁺ cDC1	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.388494426913084	0.6	False	0	3	M10
+CD1C⁺ FCER1A⁺ cDC2	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.558270030919571	0.6	False	0	0	M6
+LAMP3⁺ CCR7⁺ mature DCs	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.398648648939111	0.6	False	0	3	M12
+LILRA4⁺ TCF4⁺ pDC	Myeloid cells	theta_within_major	counts	within_major	True	0	68	68	0.189776982942296	0.6	False	0	12	M11
+VCAN⁺ matrix-remodelling CAF	Stromal (mesenchymal)	theta_within_major	counts	within_major	True	3	68	68	0.489180262392072	0.6	False	0	16	D2
+KCNJ8⁺ pericyte-like CAF	Stromal (mesenchymal)	theta_within_major	counts	within_major	True	3	68	68	0.762039282805321	0.6	True	0	3	D0
+Cycling pericyte-like CAF	Stromal (mesenchymal)	theta_within_major	counts	within_major	True	3	68	68	0.233612463626878	0.6	False	0	19	D3
+MYH11⁺ vSMC-like CAF	Stromal (mesenchymal)	theta_within_major	counts	within_major	True	3	68	68	0.650486274426656	0.6	True	0	4	D1
+XCL1⁺ XCL2⁺ NK	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.599253724248804	0.6	False	0	2	R6
+FGFBP2⁺ cytotoxic T/NK	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.869560238837883	0.6	True	0	3	R1
+IL7R⁺ CCR7⁺ naive/memory T	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.662060541283353	0.6	True	0	1	R0
+CXCL13⁺ CD8⁺ exhaustion-like T	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.895598732679314	0.6	True	0	1	R4
+GZMH⁺ CD8⁺ effector T	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.324006565637287	0.6	False	0	0	R2
+MKI67⁺ cycling T	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.561285643394282	0.6	False	0	0	R3
+FOXP3⁺ CD4⁺ Treg	T/NK	theta_within_major	counts	within_major	True	0	68	68	0.577966942779708	0.6	False	0	1	R5
+B cells	B lineage	theta_within_major	counts	within_major	True	1	68	68	0.42041875830764	0.6	False	0	2	B cells
+Plasma cells	B lineage	theta_within_major	counts	within_major	True	1	68	68	0.44744526948772	0.6	False	0	2	Plasma cells

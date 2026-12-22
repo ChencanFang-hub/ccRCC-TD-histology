@@ -1,0 +1,6 @@
+Cohort	Patients (n)	Scanner	Slide reader	Outcome used for program selection	H&E TD high group	High TD (n)	High TD (%)	H&E Angio26 high group	High Angio26 (n)
+TCGA-KIRC	393	Aperio	Trained (out-of-fold scores)	Yes	Cutoff selected in M0 patients by maximally selected log-rank statistic.	129	0.3282442748091603	Original score above cohort median	196
+CPTAC-ccRCC	168	Aperio	Frozen	Yes	TCGA-KIRC M0 cutoff on the original scale.	60	0.35714285714285715	Original score above cohort median	84
+SORCE	379	Zeiss	Frozen	No	Above the type 7 sample quantile at 1 − 129/393.	125	0.32981530343007914	Original score above cohort median	189
+Korean	300	Zeiss	Frozen	No	Top scores after rounding the product of the cohort size and 129/393 to the nearest integer.	98	0.32666666666666666	Original score above cohort median	150
+Scottish	120	Zeiss	Frozen	No	TCGA-KIRC M0 cutoff after weighted CORAL.	27	0.225	Original score above cohort median	60

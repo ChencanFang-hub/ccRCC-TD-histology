@@ -1,0 +1,21 @@
+Characteristic	TCGA-KIRC	CPTAC-ccRCC	SORCE	Korean	Scottish
+Patients, n	393	168	379	300	120
+SORCE arm, n (placebo / sorafenib 1 year / 3 years)	—	—	87 / 150 / 142	—	—
+Age, years, median (IQR)	61 (51–71)	62 (53–69)	59 (52–64)	—	—
+Male, n (%)	255 (64.9)	122 (72.6)	257 (67.8)	—	—
+pT1, n (%)	228 (58.0)	95 (56.5)	46 (12.1)	184 (61.3)	54 (45.0)
+pT2, n (%)	52 (13.2)	18 (10.7)	84 (22.2)	37 (12.3)	14 (11.7)
+pT3–4, n (%)	113 (28.8)	54 (32.1)	249 (65.7)	79 (26.3)	52 (43.3)
+Node positive, n (%)	10 (2.5)	5 (3.0)	6 (1.6)	0 (0.0)	0 (0.0)
+Grade 3–4, n (%)	189 (48.1)	59 (35.1)	264 (69.7)	172 (57.3)	39 (32.5)
+Tumor size, cm, median (IQR)	—	5.1 (3.5–7.4) [86]	8.0 (6.5–10.3) [377]	4.7 (3.2–7.0)	5.7 (3.7–8.4)
+Necrosis, n (%)	—	—	208 (54.9)	49 (16.3)	31 (25.8)
+Leibovich low (0–2), n (%)	—	—	0 (0.0)	132 (44.0)	47 (39.2)
+Leibovich intermediate (3–5), n (%)	—	—	208 (54.9)	127 (42.3)	50 (41.7)
+Leibovich high (≥6), n (%)	—	—	171 (45.1)	41 (13.7)	23 (19.2)
+KEYNOTE-564 eligible, n (%)	121 (30.8)	55 (32.7)	267 (70.4)	81 (27.0)	55 (45.8)
+Endpoint	PFI	Progression or recurrence	DFS	DFS	DFS
+Endpoint events, n (%)	79 (20.1)	36 (21.4)	139 (36.7)	53 (17.7)	27 (22.5)
+Events within 2 years, n	46	23	72	36	14
+Kaplan–Meier risk at 2 years, % (95% CI)	13.3 (10.1–17.4)	18.4 (12.5–26.5)	19.2 (15.6–23.6)	12.0 (8.8–16.3)	11.8 (7.2–19.2)
+Follow-up, months, median (IQR)	49 (26–69)	36 (11–58)	89 (73–108)	120 (89–150)	56 (44–68)

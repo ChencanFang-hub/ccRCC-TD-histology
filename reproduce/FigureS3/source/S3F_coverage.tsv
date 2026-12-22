@@ -1,0 +1,40 @@
+major	display_name	n_patients_ge10	n_datasets_with_any_cell	state
+Endothelial cells	ACKR1⁺ FBLN2⁺ venous-like endothelial cells	40	6	E1
+Endothelial cells	CEACAM1⁺ IGFBP5⁺ endothelial cells	18	5	E6
+Endothelial cells	CXCL12⁺ APLNR⁺ endothelial cells	34	6	E0
+Endothelial cells	MKI67⁺ CENPF⁺ cycling endothelial cells	7	6	E11
+Endothelial cells	DNASE1L3⁺ SPARCL1⁺ endothelial cells	40	6	E2
+Endothelial cells	EHD3⁺ ITGA8⁺ glomerular endothelial cells	14	5	E5
+Endothelial cells	ESM1⁺ ANGPT2⁺ tip-like endothelial cells	38	6	E10
+Endothelial cells	F8⁺ SULF1⁺ endothelial cells	31	6	E3
+Endothelial cells	ICAM1⁺ EGR1⁺ endothelial cells	8	5	E9
+Endothelial cells	IGFBP3⁺ FBLN5⁺ arterial-like endothelial cells	31	6	E4
+Endothelial cells	LTBP4⁺ FGL2⁺ endothelial cells	2	5	E7
+Endothelial cells	PGF⁺ CHST1⁺ endothelial cells	16	6	E8
+Endothelial cells	SEMA3G⁺ ENPP2⁺ endothelial cells	8	5	E12
+Myeloid cells	CXCL10⁺ ISG15⁺ macrophages	36	6	M7
+Myeloid cells	PCLAF⁺ UBE2C⁺ cycling myeloid cells	34	6	M9
+Myeloid cells	FOLR2⁺ SELENOP⁺ macrophages	50	6	M4
+Myeloid cells	GPR34⁺ A2M⁺ macrophages	49	6	M3
+Myeloid cells	LGMN⁺ PLIN2⁺ macrophages	47	6	M1
+Myeloid cells	NR4A3⁺ CD83⁺ macrophages	50	6	M5
+Myeloid cells	FCGR3A⁺ MTSS1⁺ non-classical monocytes	46	6	M0
+Myeloid cells	FCN1⁺ UPP1⁺ monocytes	35	6	M8
+Myeloid cells	S100A8⁺ THBS1⁺ classical monocytes	51	6	M2
+Myeloid cells	CLEC9A⁺ XCR1⁺ cDC1	36	6	M10
+Myeloid cells	CD1C⁺ FCER1A⁺ cDC2	52	6	M6
+Myeloid cells	LAMP3⁺ CCR7⁺ mature DCs	12	6	M12
+Myeloid cells	LILRA4⁺ TCF4⁺ pDC	16	6	M11
+Stromal (mesenchymal)	VCAN⁺ matrix-remodelling CAF	24	6	D2
+Stromal (mesenchymal)	KCNJ8⁺ pericyte-like CAF	48	6	D0
+Stromal (mesenchymal)	Cycling pericyte-like CAF	9	6	D3
+Stromal (mesenchymal)	MYH11⁺ vSMC-like CAF	44	6	D1
+T/NK	XCL1⁺ XCL2⁺ NK	46	6	R6
+T/NK	FGFBP2⁺ cytotoxic T/NK	47	6	R1
+T/NK	IL7R⁺ CCR7⁺ naive/memory T	48	6	R0
+T/NK	CXCL13⁺ CD8⁺ exhaustion-like T	49	6	R4
+T/NK	GZMH⁺ CD8⁺ effector T	47	6	R2
+T/NK	MKI67⁺ cycling T	49	6	R3
+T/NK	FOXP3⁺ CD4⁺ Treg	44	6	R5
+B lineage	B cells	43	6	B cells
+B lineage	Plasma cells	38	6	Plasma cells

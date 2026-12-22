@@ -1,0 +1,6 @@
+Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
+CPTAC discovery	PDC · CPTAC-CCRCC	Clark et al. (2019) [40]	TMT MS	98	Paired tumors	Protein panel selection and out-of-fold concordance	3, 5, 6, S10–S11
+CPTAC expansion	PDC · CPTAC-CCRCC	Li et al. (2023) [79]	DIA MS	109	Additional tumors	Evaluation of the fixed protein panel	5H
+CPTAC DIA	PDC · CPTAC-CCRCC	Li et al. (2023) [79]	DIA MS	212	Tumors in DIA series	Protein associations and stage I–III relapse analysis	3–7, S10–S11
+TJ-RCC	Zenodo 8063124	Hu et al. (2024) [65]	MS proteomics	100	Paired tumors	Concordance with RNA TD and molecular associations	4, 5H
+FUSCC	https://doi.org/10.1038/s41467-022-29577-x	Qu et al. (2022) [35]	MS proteomics	232	Primary tumors	Independent relapse evaluation in stage I–III disease	5I, 5K

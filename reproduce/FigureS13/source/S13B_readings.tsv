@@ -1,0 +1,44 @@
+metric	reading	SORCE	Korea	Scotland
+TD > 0.1600802241730675	original	73.9% (280/379)	54.7% (164/300)	69.2% (83/120)
+Spearman TD × Angio26	original	-0.266	-0.376	-0.054
+Spearman TD × grade_isup	original	0.171	0.238	0.043
+Spearman TD × Leibovich	original	0.219	0.288	0.148
+Cox per TCGA SD | all	original	1.50 [1.21, 1.87], P=0.000281, n=379, events=139	2.36 [1.71, 3.26], P=1.66e-07, n=300, events=53	1.67 [0.96, 2.90], P=0.068, n=120, events=27
+Cox per TCGA SD | 0-24	original	2.19 [1.64, 2.93], P=1.19e-07, n=379, events=72	2.74 [1.85, 4.05], P=4.31e-07, n=300, events=36	2.51 [1.17, 5.38], P=0.0178, n=120, events=14
+Cox per TCGA SD | 24-end	original	0.92 [0.65, 1.30], P=0.639, n=300, events=67	1.70 [0.94, 3.08], P=0.0766, n=263, events=17	1.06 [0.46, 2.44], P=0.887, n=100, events=13
+Cox high vs low | top_32.8pct	original	1.60 [1.14, 2.26], P=0.00706, n=379, events=139	3.32 [1.92, 5.74], P=1.66e-05, n=300, events=53	1.61 [0.75, 3.48], P=0.222, n=120, events=27
+KM risk | 24 months | High | top_32.8pct	original	31.4% [23.2%, 39.6%] (n=125)	22.6% [13.8%, 30.5%] (n=98)	20.9% [6.9%, 32.8%] (n=39)
+KM risk | 24 months | Low | top_32.8pct	original	13.2% [9.0%, 17.4%] (n=254)	6.9% [3.4%, 10.4%] (n=202)	7.5% [1.5%, 13.2%] (n=81)
+KM risk | 60 months | High | top_32.8pct	original	41.5% [32.7%, 50.3%] (n=125)	32.0% [22.0%, 40.7%] (n=98)	29.7% [13.2%, 43.0%] (n=39)
+KM risk | 60 months | Low | top_32.8pct	original	25.4% [19.9%, 30.8%] (n=254)	10.9% [6.5%, 15.1%] (n=202)	20.4% [9.7%, 29.8%] (n=81)
+Cox high vs low | absolute	original	1.59 [1.04, 2.42], P=0.0313, n=379, events=139	4.02 [2.02, 8.01], P=7.38e-05, n=300, events=53	1.78 [0.72, 4.42], P=0.213, n=120, events=27
+KM risk | 24 months | High | absolute	original	22.6% [17.7%, 27.5%] (n=280)	19.0% [12.7%, 24.8%] (n=164)	13.5% [5.7%, 20.6%] (n=83)
+KM risk | 24 months | Low | absolute	original	9.9% [3.9%, 15.9%] (n=99)	3.7% [0.5%, 6.8%] (n=136)	8.2% [0.0%, 16.7%] (n=37)
+KM risk | 60 months | High | absolute	original	33.4% [27.8%, 39.0%] (n=280)	26.4% [19.3%, 32.9%] (n=164)	29.0% [17.2%, 39.1%] (n=83)
+KM risk | 60 months | Low | absolute	original	23.1% [14.7%, 31.5%] (n=99)	7.4% [2.9%, 11.6%] (n=136)	11.0% [0.2%, 20.6%] (n=37)
+TD above keynote564	original	ΔC 0.058, LRT P=0.000615	ΔC 0.058, LRT P=0.000921	ΔC 0.055, LRT P=0.0584
+TD above Leibovich	original	ΔC 0.013, LRT P=0.0537	ΔC 0.007, LRT P=0.116	ΔC 0.004, LRT P=0.883
+SORCE Placebo | Cox per TCGA SD	original	1.80 [1.03, 3.14], P=0.04, n=87, events=24	NA	NA
+SORCE Sorafenib | Cox per TCGA SD	original	1.46 [1.15, 1.85], P=0.00208, n=292, events=115	NA	NA
+TD > 0.1600802241730675	CORAL	32.2% (122/379)	24.0% (72/300)	22.5% (27/120)
+Spearman TD × Angio26	CORAL	-0.509	-0.516	-0.422
+Spearman TD × grade_isup	CORAL	0.218	0.271	0.288
+Spearman TD × Leibovich	CORAL	0.238	0.309	0.392
+Cox per TCGA SD | all	CORAL	1.38 [1.10, 1.72], P=0.00453, n=379, events=139	2.37 [1.70, 3.30], P=3.01e-07, n=300, events=53	2.65 [1.42, 4.96], P=0.0023, n=120, events=27
+Cox per TCGA SD | 0-24	CORAL	1.91 [1.41, 2.59], P=3.5e-05, n=379, events=72	2.77 [1.84, 4.16], P=9.62e-07, n=300, events=36	4.48 [1.78, 11.27], P=0.00146, n=120, events=14
+Cox per TCGA SD | 24-end	CORAL	0.95 [0.69, 1.31], P=0.75, n=300, events=67	1.72 [0.96, 3.08], P=0.0663, n=263, events=17	1.58 [0.68, 3.67], P=0.291, n=100, events=13
+Cox high vs low | top_32.8pct	CORAL	1.65 [1.17, 2.32], P=0.00392, n=379, events=139	3.96 [2.27, 6.90], P=1.25e-06, n=300, events=53	1.82 [0.85, 3.90], P=0.122, n=120, events=27
+KM risk | 24 months | High | top_32.8pct	CORAL	29.9% [21.8%, 38.0%] (n=125)	24.7% [15.6%, 32.8%] (n=98)	23.3% [8.7%, 35.6%] (n=39)
+KM risk | 24 months | Low | top_32.8pct	CORAL	14.1% [9.8%, 18.4%] (n=254)	5.9% [2.6%, 9.1%] (n=202)	6.3% [0.8%, 11.5%] (n=81)
+KM risk | 60 months | High | top_32.8pct	CORAL	40.9% [32.1%, 49.7%] (n=125)	34.1% [23.9%, 42.9%] (n=98)	31.5% [15.0%, 44.8%] (n=39)
+KM risk | 60 months | Low | top_32.8pct	CORAL	25.7% [20.2%, 31.1%] (n=254)	9.9% [5.7%, 13.9%] (n=202)	19.7% [8.9%, 29.3%] (n=81)
+Cox high vs low | absolute	CORAL	1.66 [1.18, 2.33], P=0.00378, n=379, events=139	3.65 [2.13, 6.26], P=2.53e-06, n=300, events=53	2.29 [1.05, 5.01], P=0.0373, n=120, events=27
+KM risk | 24 months | High | absolute	CORAL	29.9% [21.7%, 38.1%] (n=122)	28.1% [16.8%, 37.8%] (n=72)	25.9% [7.4%, 40.7%] (n=27)
+KM risk | 24 months | Low | absolute	CORAL	14.3% [10.0%, 18.6%] (n=257)	7.0% [3.6%, 10.3%] (n=228)	7.8% [2.1%, 13.1%] (n=93)
+KM risk | 60 months | High | absolute	CORAL	41.1% [32.2%, 50.0%] (n=122)	36.7% [24.4%, 46.9%] (n=72)	37.3% [16.0%, 53.1%] (n=27)
+KM risk | 60 months | Low | absolute	CORAL	25.7% [20.3%, 31.1%] (n=257)	11.8% [7.5%, 15.9%] (n=228)	19.2% [9.5%, 27.9%] (n=93)
+TD above keynote564	CORAL	ΔC 0.051, LRT P=0.00448	ΔC 0.058, LRT P=0.000941	ΔC 0.068, LRT P=0.00959
+TD above Leibovich	CORAL	ΔC 0.009, LRT P=0.257	ΔC 0.009, LRT P=0.102	ΔC 0.002, LRT P=0.606
+SORCE Placebo | Cox per TCGA SD	CORAL	1.59 [0.92, 2.75], P=0.0986, n=87, events=24	NA	NA
+SORCE Sorafenib | Cox per TCGA SD	CORAL	1.34 [1.05, 1.71], P=0.0175, n=292, events=115	NA	NA
+Spearman original vs CORAL TD	paired	0.879	0.922	0.835

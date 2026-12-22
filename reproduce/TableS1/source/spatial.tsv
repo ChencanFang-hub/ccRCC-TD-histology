@@ -1,0 +1,9 @@
+Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
+GSE175540	GSE175540	Meylan et al. · PMID 35231421	10x Visium	23	Sections	Primary neighborhood analysis and tumor-spot TGF-β response	2, 3, S4–S6
+GSE210041	GSE210041	Davidson et al. · PMID 37335139	10x Visium	2	Sections	Primary neighborhood analysis and tumor-spot TGF-β response	2, 3, S4–S6
+TJ-RCC	Zenodo 8063124	Hu et al. · PMID 38361033	10x Visium	12	Sections	Tumor-spot TGF-β response	3
+Li et al.	10.17632/g67bkbnhhg.1	Li et al. (2022) [6]	10x Visium	16	Sections	Independent neighborhood analysis	2, S4–S5
+Salgia et al.	10.17632/35s334785n.1	Salgia et al. (2025) [56]	10x Visium	8	Sections	Independent neighborhood analysis	2, S4–S5
+Li et al.	10.17632/g67bkbnhhg.1	Li et al. (2022) [6]	10x Visium	11	Interface sections	Invasive front versus tumor interior	2, S4, S6
+GSE175540	GSE175540	Meylan et al. · PMID 35231421	Visium with H&E	24	Sections	Local morphology and gene expression	7, S15
+TJ-RCC	Zenodo 8063124	Hu et al. (2024) [65]	Visium with H&E	12	Sections	Local morphology and gene expression	7, S15

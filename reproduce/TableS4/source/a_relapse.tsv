@@ -1,0 +1,3 @@
+H&E TD contrast	Patients (n)	Events (n)	High TD (n)	High TD events (n)	Low TD (n)	Low TD events (n)	HR	95% CI lower	95% CI upper	Wald p
+High vs. low	799	122	250	68	549	54	3.03887238754129	2.11988281152325	4.35625277848507	1.45564110679859e-09
+Per reference SD	799	122	—	—	—	—	2.4735189602968	1.97632913008868	3.09578802123573	2.5724094663270502e-15

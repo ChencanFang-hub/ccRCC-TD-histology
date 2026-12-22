@@ -1,0 +1,1299 @@
+cohort	sample_index	tissue_group	level1	n
+GSE156632	1	tumor	B cells	16
+GSE156632	1	tumor	Fibroblasts	41
+GSE156632	1	tumor	Mast cells	8
+GSE156632	1	tumor	Myeloid cells	445
+GSE156632	1	tumor	NK cells	126
+GSE156632	1	tumor	Plasma cells	9
+GSE156632	1	tumor	T cells	386
+GSE156632	1	tumor	Unresolved	8
+GSE156632	1	tumor	ccRCC tumor cells	68
+GSE156632	2	non-malignant kidney	B cells	204
+GSE156632	2	non-malignant kidney	Endothelial cells	9
+GSE156632	2	non-malignant kidney	Mast cells	3
+GSE156632	2	non-malignant kidney	Myeloid cells	133
+GSE156632	2	non-malignant kidney	NK cells	78
+GSE156632	2	non-malignant kidney	Normal kidney epithelial	253
+GSE156632	2	non-malignant kidney	Plasma cells	7
+GSE156632	2	non-malignant kidney	T cells	516
+GSE156632	2	non-malignant kidney	Unresolved	52
+GSE156632	3	tumor	Doublet-like	1
+GSE156632	3	tumor	Endothelial cells	128
+GSE156632	3	tumor	Fibroblasts	144
+GSE156632	3	tumor	Myeloid cells	1163
+GSE156632	3	tumor	NK cells	25
+GSE156632	3	tumor	T cells	143
+GSE156632	3	tumor	Unresolved	8
+GSE156632	3	tumor	ccRCC tumor cells	496
+GSE156632	4	non-malignant kidney	Endothelial cells	61
+GSE156632	4	non-malignant kidney	Fibroblasts	46
+GSE156632	4	non-malignant kidney	Myeloid cells	377
+GSE156632	4	non-malignant kidney	Normal kidney epithelial	1089
+GSE156632	4	non-malignant kidney	T cells	13
+GSE156632	4	non-malignant kidney	Unresolved	16
+GSE156632	5	tumor	B cells	5
+GSE156632	5	tumor	Doublet-like	2439
+GSE156632	5	tumor	Endothelial cells	6073
+GSE156632	5	tumor	Fibroblasts	3650
+GSE156632	5	tumor	Mast cells	17
+GSE156632	5	tumor	Myeloid cells	1816
+GSE156632	5	tumor	NK cells	24
+GSE156632	5	tumor	Normal kidney epithelial	37
+GSE156632	5	tumor	Plasma cells	10
+GSE156632	5	tumor	T cells	568
+GSE156632	5	tumor	Unresolved	435
+GSE156632	5	tumor	ccRCC tumor cells	1307
+GSE156632	6	non-malignant kidney	Doublet-like	42
+GSE156632	6	non-malignant kidney	Endothelial cells	733
+GSE156632	6	non-malignant kidney	Myeloid cells	305
+GSE156632	6	non-malignant kidney	Normal kidney epithelial	7985
+GSE156632	6	non-malignant kidney	Unresolved	294
+GSE156632	7	tumor	Endothelial cells	2
+GSE156632	7	tumor	Myeloid cells	238
+GSE156632	7	tumor	Normal kidney epithelial	1
+GSE156632	7	tumor	Plasma cells	2
+GSE156632	7	tumor	Unresolved	42
+GSE156632	7	tumor	ccRCC tumor cells	482
+GSE156632	8	non-malignant kidney	Endothelial cells	21
+GSE156632	8	non-malignant kidney	Fibroblasts	19
+GSE156632	8	non-malignant kidney	Myeloid cells	28
+GSE156632	8	non-malignant kidney	Normal kidney epithelial	500
+GSE156632	8	non-malignant kidney	Unresolved	57
+GSE156632	9	tumor	Doublet-like	263
+GSE156632	9	tumor	Endothelial cells	2839
+GSE156632	9	tumor	Fibroblasts	640
+GSE156632	9	tumor	Myeloid cells	2525
+GSE156632	9	tumor	NK cells	36
+GSE156632	9	tumor	Normal kidney epithelial	7
+GSE156632	9	tumor	Plasma cells	24
+GSE156632	9	tumor	T cells	358
+GSE156632	9	tumor	Unresolved	95
+GSE156632	9	tumor	ccRCC tumor cells	2604
+GSE156632	10	non-malignant kidney	Endothelial cells	86
+GSE156632	10	non-malignant kidney	Myeloid cells	387
+GSE156632	10	non-malignant kidney	Normal kidney epithelial	5952
+GSE156632	10	non-malignant kidney	T cells	6
+GSE156632	10	non-malignant kidney	Unresolved	269
+GSE156632	11	tumor	Myeloid cells	584
+GSE156632	11	tumor	NK cells	96
+GSE156632	11	tumor	Plasma cells	4
+GSE156632	11	tumor	T cells	143
+GSE156632	11	tumor	Unresolved	7
+GSE156632	11	tumor	ccRCC tumor cells	414
+GSE156632	12	unknown	Myeloid cells	1818
+GSE156632	12	unknown	Unresolved	38
+GSE156632	12	unknown	ccRCC tumor cells	2232
+GSE159115	13	tumor	B cells	2
+GSE159115	13	tumor	Doublet-like	58
+GSE159115	13	tumor	Endothelial cells	21
+GSE159115	13	tumor	Fibroblasts	19
+GSE159115	13	tumor	Mast cells	5
+GSE159115	13	tumor	Myeloid cells	495
+GSE159115	13	tumor	NK cells	6
+GSE159115	13	tumor	Normal kidney epithelial	3
+GSE159115	13	tumor	Plasma cells	5
+GSE159115	13	tumor	T cells	96
+GSE159115	13	tumor	Unresolved	17
+GSE159115	13	tumor	ccRCC tumor cells	854
+GSE159115	14	tumor	B cells	19
+GSE159115	14	tumor	Doublet-like	15
+GSE159115	14	tumor	Endothelial cells	309
+GSE159115	14	tumor	Fibroblasts	42
+GSE159115	14	tumor	Mast cells	4
+GSE159115	14	tumor	Myeloid cells	528
+GSE159115	14	tumor	NK cells	49
+GSE159115	14	tumor	Plasma cells	9
+GSE159115	14	tumor	T cells	122
+GSE159115	14	tumor	Unresolved	10
+GSE159115	14	tumor	ccRCC tumor cells	107
+GSE159115	15	non-malignant kidney	B cells	1
+GSE159115	15	non-malignant kidney	Doublet-like	17
+GSE159115	15	non-malignant kidney	Endothelial cells	158
+GSE159115	15	non-malignant kidney	Fibroblasts	16
+GSE159115	15	non-malignant kidney	Myeloid cells	46
+GSE159115	15	non-malignant kidney	NK cells	3
+GSE159115	15	non-malignant kidney	Normal kidney epithelial	300
+GSE159115	15	non-malignant kidney	Plasma cells	1
+GSE159115	15	non-malignant kidney	T cells	6
+GSE159115	15	non-malignant kidney	Unresolved	19
+GSE159115	15	non-malignant kidney	ccRCC tumor cells	1
+GSE159115	16	tumor	Doublet-like	188
+GSE159115	16	tumor	Endothelial cells	560
+GSE159115	16	tumor	Fibroblasts	544
+GSE159115	16	tumor	Mast cells	14
+GSE159115	16	tumor	Myeloid cells	450
+GSE159115	16	tumor	NK cells	2
+GSE159115	16	tumor	Normal kidney epithelial	6
+GSE159115	16	tumor	Plasma cells	2
+GSE159115	16	tumor	T cells	14
+GSE159115	16	tumor	Unresolved	30
+GSE159115	16	tumor	ccRCC tumor cells	1170
+GSE159115	17	non-malignant kidney	Doublet-like	16
+GSE159115	17	non-malignant kidney	Endothelial cells	90
+GSE159115	17	non-malignant kidney	Fibroblasts	5
+GSE159115	17	non-malignant kidney	Myeloid cells	2
+GSE159115	17	non-malignant kidney	Normal kidney epithelial	389
+GSE159115	17	non-malignant kidney	Unresolved	8
+GSE159115	17	non-malignant kidney	ccRCC tumor cells	1
+GSE159115	18	non-malignant kidney	B cells	4
+GSE159115	18	non-malignant kidney	Doublet-like	4
+GSE159115	18	non-malignant kidney	Endothelial cells	45
+GSE159115	18	non-malignant kidney	Fibroblasts	15
+GSE159115	18	non-malignant kidney	Myeloid cells	32
+GSE159115	18	non-malignant kidney	NK cells	4
+GSE159115	18	non-malignant kidney	Normal kidney epithelial	719
+GSE159115	18	non-malignant kidney	Plasma cells	1
+GSE159115	18	non-malignant kidney	T cells	17
+GSE159115	18	non-malignant kidney	Unresolved	101
+GSE159115	18	non-malignant kidney	ccRCC tumor cells	6
+GSE159115	19	non-malignant kidney	Doublet-like	7
+GSE159115	19	non-malignant kidney	Endothelial cells	114
+GSE159115	19	non-malignant kidney	Fibroblasts	74
+GSE159115	19	non-malignant kidney	Myeloid cells	27
+GSE159115	19	non-malignant kidney	NK cells	3
+GSE159115	19	non-malignant kidney	Normal kidney epithelial	99
+GSE159115	19	non-malignant kidney	T cells	24
+GSE159115	19	non-malignant kidney	Unresolved	70
+GSE159115	19	non-malignant kidney	ccRCC tumor cells	9
+GSE159115	20	tumor	B cells	38
+GSE159115	20	tumor	Doublet-like	10
+GSE159115	20	tumor	Endothelial cells	42
+GSE159115	20	tumor	Fibroblasts	85
+GSE159115	20	tumor	Mast cells	23
+GSE159115	20	tumor	Myeloid cells	988
+GSE159115	20	tumor	NK cells	34
+GSE159115	20	tumor	Normal kidney epithelial	5
+GSE159115	20	tumor	Plasma cells	15
+GSE159115	20	tumor	T cells	719
+GSE159115	20	tumor	Unresolved	10
+GSE159115	20	tumor	ccRCC tumor cells	603
+GSE159115	21	non-malignant kidney	B cells	23
+GSE159115	21	non-malignant kidney	Doublet-like	7
+GSE159115	21	non-malignant kidney	Endothelial cells	280
+GSE159115	21	non-malignant kidney	Fibroblasts	31
+GSE159115	21	non-malignant kidney	Myeloid cells	150
+GSE159115	21	non-malignant kidney	NK cells	71
+GSE159115	21	non-malignant kidney	Normal kidney epithelial	334
+GSE159115	21	non-malignant kidney	Plasma cells	4
+GSE159115	21	non-malignant kidney	T cells	194
+GSE159115	21	non-malignant kidney	Unresolved	69
+GSE159115	21	non-malignant kidney	ccRCC tumor cells	8
+GSE159115	22	tumor	B cells	8
+GSE159115	22	tumor	Doublet-like	31
+GSE159115	22	tumor	Endothelial cells	10
+GSE159115	22	tumor	Fibroblasts	19
+GSE159115	22	tumor	Mast cells	2
+GSE159115	22	tumor	Myeloid cells	592
+GSE159115	22	tumor	NK cells	5
+GSE159115	22	tumor	Normal kidney epithelial	28
+GSE159115	22	tumor	Plasma cells	5
+GSE159115	22	tumor	T cells	53
+GSE159115	22	tumor	Unresolved	33
+GSE159115	22	tumor	ccRCC tumor cells	1040
+GSE159115	23	non-malignant kidney	Doublet-like	69
+GSE159115	23	non-malignant kidney	Endothelial cells	257
+GSE159115	23	non-malignant kidney	Fibroblasts	44
+GSE159115	23	non-malignant kidney	Myeloid cells	149
+GSE159115	23	non-malignant kidney	NK cells	3
+GSE159115	23	non-malignant kidney	Normal kidney epithelial	673
+GSE159115	23	non-malignant kidney	Plasma cells	2
+GSE159115	23	non-malignant kidney	T cells	14
+GSE159115	23	non-malignant kidney	Unresolved	39
+GSE159115	23	non-malignant kidney	ccRCC tumor cells	1
+GSE159115	24	tumor	B cells	10
+GSE159115	24	tumor	Doublet-like	343
+GSE159115	24	tumor	Endothelial cells	1173
+GSE159115	24	tumor	Fibroblasts	651
+GSE159115	24	tumor	Mast cells	12
+GSE159115	24	tumor	Myeloid cells	274
+GSE159115	24	tumor	NK cells	13
+GSE159115	24	tumor	Normal kidney epithelial	5
+GSE159115	24	tumor	Plasma cells	6
+GSE159115	24	tumor	T cells	133
+GSE159115	24	tumor	Unresolved	60
+GSE159115	24	tumor	ccRCC tumor cells	2838
+GSE159115	25	tumor	B cells	35
+GSE159115	25	tumor	Doublet-like	150
+GSE159115	25	tumor	Endothelial cells	793
+GSE159115	25	tumor	Fibroblasts	589
+GSE159115	25	tumor	Mast cells	3
+GSE159115	25	tumor	Myeloid cells	529
+GSE159115	25	tumor	NK cells	11
+GSE159115	25	tumor	Normal kidney epithelial	6
+GSE159115	25	tumor	Plasma cells	30
+GSE159115	25	tumor	T cells	81
+GSE159115	25	tumor	Unresolved	81
+GSE159115	25	tumor	ccRCC tumor cells	1087
+GSE178481	26	non-malignant kidney	B cells	98
+GSE178481	26	non-malignant kidney	Doublet-like	21
+GSE178481	26	non-malignant kidney	Endothelial cells	1052
+GSE178481	26	non-malignant kidney	Fibroblasts	704
+GSE178481	26	non-malignant kidney	Mast cells	4
+GSE178481	26	non-malignant kidney	Myeloid cells	1628
+GSE178481	26	non-malignant kidney	NK cells	281
+GSE178481	26	non-malignant kidney	Normal kidney epithelial	561
+GSE178481	26	non-malignant kidney	Plasma cells	29
+GSE178481	26	non-malignant kidney	T cells	1189
+GSE178481	26	non-malignant kidney	Unresolved	244
+GSE178481	26	non-malignant kidney	ccRCC tumor cells	10
+GSE178481	27	tumor	B cells	110
+GSE178481	27	tumor	Doublet-like	5
+GSE178481	27	tumor	Endothelial cells	51
+GSE178481	27	tumor	Fibroblasts	144
+GSE178481	27	tumor	Mast cells	13
+GSE178481	27	tumor	Myeloid cells	1046
+GSE178481	27	tumor	NK cells	799
+GSE178481	27	tumor	Plasma cells	35
+GSE178481	27	tumor	T cells	6792
+GSE178481	27	tumor	Unresolved	42
+GSE178481	27	tumor	ccRCC tumor cells	53
+GSE178481	28	non-malignant kidney	B cells	28
+GSE178481	28	non-malignant kidney	Doublet-like	2
+GSE178481	28	non-malignant kidney	Endothelial cells	88
+GSE178481	28	non-malignant kidney	Fibroblasts	221
+GSE178481	28	non-malignant kidney	Mast cells	1
+GSE178481	28	non-malignant kidney	Myeloid cells	621
+GSE178481	28	non-malignant kidney	NK cells	81
+GSE178481	28	non-malignant kidney	Normal kidney epithelial	517
+GSE178481	28	non-malignant kidney	Plasma cells	6
+GSE178481	28	non-malignant kidney	T cells	344
+GSE178481	28	non-malignant kidney	Unresolved	89
+GSE178481	28	non-malignant kidney	ccRCC tumor cells	3
+GSE178481	29	tumor	B cells	267
+GSE178481	29	tumor	Doublet-like	53
+GSE178481	29	tumor	Endothelial cells	58
+GSE178481	29	tumor	Fibroblasts	134
+GSE178481	29	tumor	Mast cells	9
+GSE178481	29	tumor	Myeloid cells	1613
+GSE178481	29	tumor	NK cells	144
+GSE178481	29	tumor	Normal kidney epithelial	1
+GSE178481	29	tumor	Plasma cells	120
+GSE178481	29	tumor	T cells	1890
+GSE178481	29	tumor	Unresolved	98
+GSE178481	29	tumor	ccRCC tumor cells	33
+GSE178481	30	tumor	B cells	154
+GSE178481	30	tumor	Doublet-like	30
+GSE178481	30	tumor	Endothelial cells	25
+GSE178481	30	tumor	Fibroblasts	79
+GSE178481	30	tumor	Mast cells	4
+GSE178481	30	tumor	Myeloid cells	1325
+GSE178481	30	tumor	NK cells	198
+GSE178481	30	tumor	Normal kidney epithelial	2
+GSE178481	30	tumor	Plasma cells	37
+GSE178481	30	tumor	T cells	2911
+GSE178481	30	tumor	Unresolved	55
+GSE178481	30	tumor	ccRCC tumor cells	68
+GSE178481	31	non-malignant kidney	B cells	43
+GSE178481	31	non-malignant kidney	Doublet-like	2
+GSE178481	31	non-malignant kidney	Endothelial cells	182
+GSE178481	31	non-malignant kidney	Fibroblasts	146
+GSE178481	31	non-malignant kidney	Mast cells	2
+GSE178481	31	non-malignant kidney	Myeloid cells	184
+GSE178481	31	non-malignant kidney	NK cells	77
+GSE178481	31	non-malignant kidney	Normal kidney epithelial	192
+GSE178481	31	non-malignant kidney	Plasma cells	12
+GSE178481	31	non-malignant kidney	T cells	185
+GSE178481	31	non-malignant kidney	Unresolved	41
+GSE178481	31	non-malignant kidney	ccRCC tumor cells	2
+GSE178481	32	tumor	B cells	107
+GSE178481	32	tumor	Doublet-like	47
+GSE178481	32	tumor	Endothelial cells	142
+GSE178481	32	tumor	Fibroblasts	1557
+GSE178481	32	tumor	Mast cells	87
+GSE178481	32	tumor	Myeloid cells	1206
+GSE178481	32	tumor	NK cells	565
+GSE178481	32	tumor	Normal kidney epithelial	2
+GSE178481	32	tumor	Plasma cells	25
+GSE178481	32	tumor	T cells	2999
+GSE178481	32	tumor	Unresolved	29
+GSE178481	32	tumor	ccRCC tumor cells	30
+GSE178481	33	non-malignant kidney	B cells	65
+GSE178481	33	non-malignant kidney	Doublet-like	9
+GSE178481	33	non-malignant kidney	Endothelial cells	422
+GSE178481	33	non-malignant kidney	Fibroblasts	302
+GSE178481	33	non-malignant kidney	Mast cells	7
+GSE178481	33	non-malignant kidney	Myeloid cells	880
+GSE178481	33	non-malignant kidney	NK cells	316
+GSE178481	33	non-malignant kidney	Normal kidney epithelial	743
+GSE178481	33	non-malignant kidney	Plasma cells	19
+GSE178481	33	non-malignant kidney	T cells	1180
+GSE178481	33	non-malignant kidney	Unresolved	230
+GSE178481	33	non-malignant kidney	ccRCC tumor cells	12
+GSE178481	34	tumor	B cells	70
+GSE178481	34	tumor	Doublet-like	55
+GSE178481	34	tumor	Endothelial cells	148
+GSE178481	34	tumor	Fibroblasts	603
+GSE178481	34	tumor	Mast cells	119
+GSE178481	34	tumor	Myeloid cells	2314
+GSE178481	34	tumor	NK cells	1388
+GSE178481	34	tumor	Normal kidney epithelial	4
+GSE178481	34	tumor	Plasma cells	17
+GSE178481	34	tumor	T cells	3408
+GSE178481	34	tumor	Unresolved	64
+GSE178481	34	tumor	ccRCC tumor cells	273
+GSE178481	35	tumor	B cells	30
+GSE178481	35	tumor	Doublet-like	101
+GSE178481	35	tumor	Endothelial cells	732
+GSE178481	35	tumor	Fibroblasts	2440
+GSE178481	35	tumor	Mast cells	120
+GSE178481	35	tumor	Myeloid cells	2966
+GSE178481	35	tumor	NK cells	830
+GSE178481	35	tumor	Normal kidney epithelial	3
+GSE178481	35	tumor	Plasma cells	10
+GSE178481	35	tumor	T cells	2211
+GSE178481	35	tumor	Unresolved	48
+GSE178481	35	tumor	ccRCC tumor cells	254
+GSE178481	36	tumor	B cells	98
+GSE178481	36	tumor	Doublet-like	103
+GSE178481	36	tumor	Endothelial cells	1125
+GSE178481	36	tumor	Fibroblasts	2352
+GSE178481	36	tumor	Mast cells	251
+GSE178481	36	tumor	Myeloid cells	3451
+GSE178481	36	tumor	NK cells	993
+GSE178481	36	tumor	Normal kidney epithelial	7
+GSE178481	36	tumor	Plasma cells	34
+GSE178481	36	tumor	T cells	2306
+GSE178481	36	tumor	Unresolved	58
+GSE178481	36	tumor	ccRCC tumor cells	439
+GSE178481	37	non-malignant kidney	B cells	302
+GSE178481	37	non-malignant kidney	Doublet-like	3
+GSE178481	37	non-malignant kidney	Endothelial cells	47
+GSE178481	37	non-malignant kidney	Fibroblasts	99
+GSE178481	37	non-malignant kidney	Mast cells	2
+GSE178481	37	non-malignant kidney	Myeloid cells	715
+GSE178481	37	non-malignant kidney	NK cells	62
+GSE178481	37	non-malignant kidney	Normal kidney epithelial	50
+GSE178481	37	non-malignant kidney	Plasma cells	102
+GSE178481	37	non-malignant kidney	T cells	1781
+GSE178481	37	non-malignant kidney	Unresolved	67
+GSE178481	37	non-malignant kidney	ccRCC tumor cells	9
+GSE178481	38	tumor	B cells	60
+GSE178481	38	tumor	Doublet-like	48
+GSE178481	38	tumor	Endothelial cells	187
+GSE178481	38	tumor	Fibroblasts	341
+GSE178481	38	tumor	Mast cells	22
+GSE178481	38	tumor	Myeloid cells	2715
+GSE178481	38	tumor	NK cells	489
+GSE178481	38	tumor	Normal kidney epithelial	35
+GSE178481	38	tumor	Plasma cells	45
+GSE178481	38	tumor	T cells	4389
+GSE178481	38	tumor	Unresolved	111
+GSE178481	38	tumor	ccRCC tumor cells	780
+GSE178481	39	non-malignant kidney	B cells	259
+GSE178481	39	non-malignant kidney	Doublet-like	12
+GSE178481	39	non-malignant kidney	Endothelial cells	120
+GSE178481	39	non-malignant kidney	Fibroblasts	129
+GSE178481	39	non-malignant kidney	Mast cells	41
+GSE178481	39	non-malignant kidney	Myeloid cells	1232
+GSE178481	39	non-malignant kidney	NK cells	960
+GSE178481	39	non-malignant kidney	Normal kidney epithelial	78
+GSE178481	39	non-malignant kidney	Plasma cells	51
+GSE178481	39	non-malignant kidney	T cells	3055
+GSE178481	39	non-malignant kidney	Unresolved	79
+GSE178481	39	non-malignant kidney	ccRCC tumor cells	9
+GSE178481	40	tumor	B cells	143
+GSE178481	40	tumor	Doublet-like	30
+GSE178481	40	tumor	Endothelial cells	176
+GSE178481	40	tumor	Fibroblasts	1061
+GSE178481	40	tumor	Mast cells	483
+GSE178481	40	tumor	Myeloid cells	659
+GSE178481	40	tumor	NK cells	1604
+GSE178481	40	tumor	Normal kidney epithelial	6
+GSE178481	40	tumor	Plasma cells	39
+GSE178481	40	tumor	T cells	3663
+GSE178481	40	tumor	Unresolved	37
+GSE178481	40	tumor	ccRCC tumor cells	150
+GSE178481	41	tumor	B cells	226
+GSE178481	41	tumor	Doublet-like	24
+GSE178481	41	tumor	Endothelial cells	235
+GSE178481	41	tumor	Fibroblasts	568
+GSE178481	41	tumor	Mast cells	201
+GSE178481	41	tumor	Myeloid cells	755
+GSE178481	41	tumor	NK cells	593
+GSE178481	41	tumor	Plasma cells	65
+GSE178481	41	tumor	T cells	4360
+GSE178481	41	tumor	Unresolved	40
+GSE178481	41	tumor	ccRCC tumor cells	33
+GSE178481	42	tumor	B cells	170
+GSE178481	42	tumor	Doublet-like	42
+GSE178481	42	tumor	Endothelial cells	333
+GSE178481	42	tumor	Fibroblasts	884
+GSE178481	42	tumor	Mast cells	446
+GSE178481	42	tumor	Myeloid cells	1036
+GSE178481	42	tumor	NK cells	998
+GSE178481	42	tumor	Plasma cells	37
+GSE178481	42	tumor	T cells	5344
+GSE178481	42	tumor	Unresolved	35
+GSE178481	42	tumor	ccRCC tumor cells	31
+GSE178481	43	non-malignant kidney	B cells	19
+GSE178481	43	non-malignant kidney	Doublet-like	3
+GSE178481	43	non-malignant kidney	Endothelial cells	250
+GSE178481	43	non-malignant kidney	Fibroblasts	95
+GSE178481	43	non-malignant kidney	Myeloid cells	214
+GSE178481	43	non-malignant kidney	NK cells	75
+GSE178481	43	non-malignant kidney	Normal kidney epithelial	129
+GSE178481	43	non-malignant kidney	Plasma cells	3
+GSE178481	43	non-malignant kidney	T cells	409
+GSE178481	43	non-malignant kidney	Unresolved	36
+GSE178481	43	non-malignant kidney	ccRCC tumor cells	1
+GSE178481	44	tumor	B cells	132
+GSE178481	44	tumor	Doublet-like	8
+GSE178481	44	tumor	Endothelial cells	53
+GSE178481	44	tumor	Fibroblasts	157
+GSE178481	44	tumor	Mast cells	10
+GSE178481	44	tumor	Myeloid cells	435
+GSE178481	44	tumor	NK cells	183
+GSE178481	44	tumor	Plasma cells	31
+GSE178481	44	tumor	T cells	2252
+GSE178481	44	tumor	Unresolved	13
+GSE178481	44	tumor	ccRCC tumor cells	80
+GSE178481	45	tumor	B cells	38
+GSE178481	45	tumor	Doublet-like	15
+GSE178481	45	tumor	Endothelial cells	212
+GSE178481	45	tumor	Fibroblasts	1153
+GSE178481	45	tumor	Mast cells	66
+GSE178481	45	tumor	Myeloid cells	473
+GSE178481	45	tumor	NK cells	507
+GSE178481	45	tumor	Normal kidney epithelial	7
+GSE178481	45	tumor	Plasma cells	12
+GSE178481	45	tumor	T cells	948
+GSE178481	45	tumor	Unresolved	7
+GSE178481	45	tumor	ccRCC tumor cells	40
+GSE178481	46	non-malignant kidney	B cells	83
+GSE178481	46	non-malignant kidney	Doublet-like	7
+GSE178481	46	non-malignant kidney	Endothelial cells	69
+GSE178481	46	non-malignant kidney	Fibroblasts	80
+GSE178481	46	non-malignant kidney	Mast cells	1
+GSE178481	46	non-malignant kidney	Myeloid cells	308
+GSE178481	46	non-malignant kidney	NK cells	143
+GSE178481	46	non-malignant kidney	Normal kidney epithelial	45
+GSE178481	46	non-malignant kidney	Plasma cells	19
+GSE178481	46	non-malignant kidney	T cells	672
+GSE178481	46	non-malignant kidney	Unresolved	17
+GSE178481	47	non-malignant kidney	B cells	6
+GSE178481	47	non-malignant kidney	Doublet-like	17
+GSE178481	47	non-malignant kidney	Endothelial cells	357
+GSE178481	47	non-malignant kidney	Fibroblasts	195
+GSE178481	47	non-malignant kidney	Mast cells	6
+GSE178481	47	non-malignant kidney	Myeloid cells	1092
+GSE178481	47	non-malignant kidney	NK cells	552
+GSE178481	47	non-malignant kidney	Normal kidney epithelial	248
+GSE178481	47	non-malignant kidney	Plasma cells	5
+GSE178481	47	non-malignant kidney	T cells	1023
+GSE178481	47	non-malignant kidney	Unresolved	36
+GSE178481	48	tumor	B cells	5
+GSE178481	48	tumor	Doublet-like	11
+GSE178481	48	tumor	Endothelial cells	146
+GSE178481	48	tumor	Fibroblasts	326
+GSE178481	48	tumor	Mast cells	99
+GSE178481	48	tumor	Myeloid cells	1557
+GSE178481	48	tumor	NK cells	1494
+GSE178481	48	tumor	Plasma cells	4
+GSE178481	48	tumor	T cells	2506
+GSE178481	48	tumor	Unresolved	12
+GSE178481	48	tumor	ccRCC tumor cells	2
+GSE178481	49	tumor	B cells	2
+GSE178481	49	tumor	Doublet-like	22
+GSE178481	49	tumor	Endothelial cells	171
+GSE178481	49	tumor	Fibroblasts	685
+GSE178481	49	tumor	Mast cells	24
+GSE178481	49	tumor	Myeloid cells	1472
+GSE178481	49	tumor	NK cells	647
+GSE178481	49	tumor	T cells	2318
+GSE178481	49	tumor	Unresolved	9
+GSE178481	49	tumor	ccRCC tumor cells	1
+GSE202374	50	tumor	B cells	99
+GSE202374	50	tumor	Doublet-like	10
+GSE202374	50	tumor	Endothelial cells	32
+GSE202374	50	tumor	Fibroblasts	119
+GSE202374	50	tumor	Mast cells	80
+GSE202374	50	tumor	Myeloid cells	377
+GSE202374	50	tumor	NK cells	505
+GSE202374	50	tumor	Normal kidney epithelial	5
+GSE202374	50	tumor	Plasma cells	26
+GSE202374	50	tumor	T cells	5132
+GSE202374	50	tumor	Unresolved	27
+GSE202374	50	tumor	ccRCC tumor cells	36
+GSE202374	51	tumor	B cells	159
+GSE202374	51	tumor	Doublet-like	7
+GSE202374	51	tumor	Endothelial cells	49
+GSE202374	51	tumor	Fibroblasts	73
+GSE202374	51	tumor	Mast cells	13
+GSE202374	51	tumor	Myeloid cells	1888
+GSE202374	51	tumor	NK cells	823
+GSE202374	51	tumor	Normal kidney epithelial	2
+GSE202374	51	tumor	Plasma cells	62
+GSE202374	51	tumor	T cells	2604
+GSE202374	51	tumor	Unresolved	22
+GSE202374	51	tumor	ccRCC tumor cells	763
+GSE202374	52	tumor	B cells	28
+GSE202374	52	tumor	Doublet-like	3
+GSE202374	52	tumor	Mast cells	8
+GSE202374	52	tumor	Myeloid cells	1032
+GSE202374	52	tumor	NK cells	294
+GSE202374	52	tumor	Plasma cells	19
+GSE202374	52	tumor	T cells	1932
+GSE202374	52	tumor	Unresolved	11
+GSE202374	52	tumor	ccRCC tumor cells	40
+GSE202374	53	tumor	B cells	68
+GSE202374	53	tumor	Mast cells	2
+GSE202374	53	tumor	Myeloid cells	706
+GSE202374	53	tumor	NK cells	559
+GSE202374	53	tumor	Plasma cells	7
+GSE202374	53	tumor	T cells	2782
+GSE202374	53	tumor	Unresolved	41
+GSE202374	53	tumor	ccRCC tumor cells	11
+GSE202374	54	tumor	B cells	9
+GSE202374	54	tumor	Doublet-like	2
+GSE202374	54	tumor	Endothelial cells	2
+GSE202374	54	tumor	Mast cells	10
+GSE202374	54	tumor	Myeloid cells	1761
+GSE202374	54	tumor	NK cells	256
+GSE202374	54	tumor	Normal kidney epithelial	1
+GSE202374	54	tumor	Plasma cells	31
+GSE202374	54	tumor	T cells	1985
+GSE202374	54	tumor	Unresolved	20
+GSE202374	54	tumor	ccRCC tumor cells	78
+GSE207493	55	tumor	B cells	161
+GSE207493	55	tumor	Doublet-like	190
+GSE207493	55	tumor	Endothelial cells	2472
+GSE207493	55	tumor	Fibroblasts	1262
+GSE207493	55	tumor	Mast cells	28
+GSE207493	55	tumor	Myeloid cells	960
+GSE207493	55	tumor	NK cells	519
+GSE207493	55	tumor	Normal kidney epithelial	16
+GSE207493	55	tumor	Plasma cells	74
+GSE207493	55	tumor	T cells	2735
+GSE207493	55	tumor	Unresolved	58
+GSE207493	55	tumor	ccRCC tumor cells	777
+GSE207493	56	tumor	B cells	8
+GSE207493	56	tumor	Doublet-like	512
+GSE207493	56	tumor	Endothelial cells	515
+GSE207493	56	tumor	Fibroblasts	267
+GSE207493	56	tumor	Mast cells	18
+GSE207493	56	tumor	Myeloid cells	594
+GSE207493	56	tumor	NK cells	344
+GSE207493	56	tumor	Normal kidney epithelial	439
+GSE207493	56	tumor	Plasma cells	1
+GSE207493	56	tumor	T cells	566
+GSE207493	56	tumor	Unresolved	1477
+GSE207493	56	tumor	ccRCC tumor cells	3577
+GSE207493	57	tumor	B cells	63
+GSE207493	57	tumor	Doublet-like	30
+GSE207493	57	tumor	Endothelial cells	327
+GSE207493	57	tumor	Fibroblasts	314
+GSE207493	57	tumor	Mast cells	153
+GSE207493	57	tumor	Myeloid cells	1432
+GSE207493	57	tumor	NK cells	1675
+GSE207493	57	tumor	Normal kidney epithelial	2
+GSE207493	57	tumor	Plasma cells	39
+GSE207493	57	tumor	T cells	3799
+GSE207493	57	tumor	Unresolved	44
+GSE207493	57	tumor	ccRCC tumor cells	109
+GSE207493	58	tumor	B cells	93
+GSE207493	58	tumor	Doublet-like	131
+GSE207493	58	tumor	Endothelial cells	434
+GSE207493	58	tumor	Fibroblasts	367
+GSE207493	58	tumor	Low quality	1
+GSE207493	58	tumor	Mast cells	114
+GSE207493	58	tumor	Myeloid cells	1209
+GSE207493	58	tumor	NK cells	377
+GSE207493	58	tumor	Normal kidney epithelial	14
+GSE207493	58	tumor	Plasma cells	93
+GSE207493	58	tumor	T cells	1688
+GSE207493	58	tumor	Unresolved	20
+GSE207493	58	tumor	ccRCC tumor cells	3540
+GSE207493	59	tumor	B cells	57
+GSE207493	59	tumor	Doublet-like	150
+GSE207493	59	tumor	Endothelial cells	323
+GSE207493	59	tumor	Fibroblasts	334
+GSE207493	59	tumor	Mast cells	52
+GSE207493	59	tumor	Myeloid cells	2059
+GSE207493	59	tumor	NK cells	258
+GSE207493	59	tumor	Normal kidney epithelial	5
+GSE207493	59	tumor	Plasma cells	20
+GSE207493	59	tumor	T cells	1860
+GSE207493	59	tumor	Unresolved	28
+GSE207493	59	tumor	ccRCC tumor cells	2828
+GSE207493	60	tumor	B cells	13
+GSE207493	60	tumor	Doublet-like	236
+GSE207493	60	tumor	Endothelial cells	367
+GSE207493	60	tumor	Fibroblasts	343
+GSE207493	60	tumor	Mast cells	6
+GSE207493	60	tumor	Myeloid cells	1014
+GSE207493	60	tumor	NK cells	204
+GSE207493	60	tumor	Normal kidney epithelial	23
+GSE207493	60	tumor	Plasma cells	18
+GSE207493	60	tumor	T cells	1340
+GSE207493	60	tumor	Unresolved	28
+GSE207493	60	tumor	ccRCC tumor cells	5477
+GSE207493	61	tumor	B cells	17
+GSE207493	61	tumor	Doublet-like	172
+GSE207493	61	tumor	Endothelial cells	1046
+GSE207493	61	tumor	Fibroblasts	881
+GSE207493	61	tumor	Mast cells	21
+GSE207493	61	tumor	Myeloid cells	1799
+GSE207493	61	tumor	NK cells	255
+GSE207493	61	tumor	Normal kidney epithelial	13
+GSE207493	61	tumor	Plasma cells	21
+GSE207493	61	tumor	T cells	1347
+GSE207493	61	tumor	Unresolved	44
+GSE207493	61	tumor	ccRCC tumor cells	2398
+GSE207493	62	tumor	B cells	110
+GSE207493	62	tumor	Doublet-like	21
+GSE207493	62	tumor	Endothelial cells	214
+GSE207493	62	tumor	Fibroblasts	47
+GSE207493	62	tumor	Mast cells	16
+GSE207493	62	tumor	Myeloid cells	1425
+GSE207493	62	tumor	NK cells	469
+GSE207493	62	tumor	Normal kidney epithelial	2
+GSE207493	62	tumor	Plasma cells	89
+GSE207493	62	tumor	T cells	3555
+GSE207493	62	tumor	Unresolved	31
+GSE207493	62	tumor	ccRCC tumor cells	414
+GSE207493	63	tumor	B cells	5
+GSE207493	63	tumor	Doublet-like	772
+GSE207493	63	tumor	Endothelial cells	1157
+GSE207493	63	tumor	Fibroblasts	531
+GSE207493	63	tumor	Mast cells	9
+GSE207493	63	tumor	Myeloid cells	2230
+GSE207493	63	tumor	NK cells	332
+GSE207493	63	tumor	Normal kidney epithelial	102
+GSE207493	63	tumor	Plasma cells	9
+GSE207493	63	tumor	T cells	491
+GSE207493	63	tumor	Unresolved	781
+GSE207493	63	tumor	ccRCC tumor cells	1628
+GSE207493	64	tumor	B cells	18
+GSE207493	64	tumor	Doublet-like	110
+GSE207493	64	tumor	Endothelial cells	795
+GSE207493	64	tumor	Fibroblasts	1004
+GSE207493	64	tumor	Low quality	1
+GSE207493	64	tumor	Mast cells	34
+GSE207493	64	tumor	Myeloid cells	468
+GSE207493	64	tumor	NK cells	354
+GSE207493	64	tumor	Normal kidney epithelial	4
+GSE207493	64	tumor	Plasma cells	4
+GSE207493	64	tumor	T cells	705
+GSE207493	64	tumor	Unresolved	4
+GSE207493	64	tumor	ccRCC tumor cells	1512
+GSE207493	65	tumor	B cells	23
+GSE207493	65	tumor	Doublet-like	138
+GSE207493	65	tumor	Endothelial cells	668
+GSE207493	65	tumor	Fibroblasts	363
+GSE207493	65	tumor	Mast cells	84
+GSE207493	65	tumor	Myeloid cells	1900
+GSE207493	65	tumor	NK cells	557
+GSE207493	65	tumor	Normal kidney epithelial	12
+GSE207493	65	tumor	Plasma cells	8
+GSE207493	65	tumor	T cells	1426
+GSE207493	65	tumor	Unresolved	38
+GSE207493	65	tumor	ccRCC tumor cells	4060
+GSE207493	66	tumor	B cells	23
+GSE207493	66	tumor	Doublet-like	50
+GSE207493	66	tumor	Endothelial cells	363
+GSE207493	66	tumor	Fibroblasts	382
+GSE207493	66	tumor	Mast cells	118
+GSE207493	66	tumor	Myeloid cells	2803
+GSE207493	66	tumor	NK cells	1270
+GSE207493	66	tumor	Normal kidney epithelial	160
+GSE207493	66	tumor	Plasma cells	19
+GSE207493	66	tumor	T cells	2010
+GSE207493	66	tumor	Unresolved	31
+GSE207493	66	tumor	ccRCC tumor cells	746
+GSE207493	67	tumor	B cells	32
+GSE207493	67	tumor	Doublet-like	98
+GSE207493	67	tumor	Endothelial cells	699
+GSE207493	67	tumor	Fibroblasts	407
+GSE207493	67	tumor	Mast cells	36
+GSE207493	67	tumor	Myeloid cells	638
+GSE207493	67	tumor	NK cells	697
+GSE207493	67	tumor	Normal kidney epithelial	2
+GSE207493	67	tumor	Plasma cells	53
+GSE207493	67	tumor	T cells	2954
+GSE207493	67	tumor	Unresolved	17
+GSE207493	67	tumor	ccRCC tumor cells	879
+GSE207493	68	tumor	B cells	65
+GSE207493	68	tumor	Doublet-like	366
+GSE207493	68	tumor	Endothelial cells	16
+GSE207493	68	tumor	Fibroblasts	119
+GSE207493	68	tumor	Mast cells	23
+GSE207493	68	tumor	Myeloid cells	401
+GSE207493	68	tumor	NK cells	90
+GSE207493	68	tumor	Normal kidney epithelial	5
+GSE207493	68	tumor	Plasma cells	93
+GSE207493	68	tumor	T cells	1866
+GSE207493	68	tumor	Unresolved	89
+GSE207493	68	tumor	ccRCC tumor cells	3304
+GSE207493	69	tumor	B cells	34
+GSE207493	69	tumor	Doublet-like	185
+GSE207493	69	tumor	Endothelial cells	945
+GSE207493	69	tumor	Fibroblasts	440
+GSE207493	69	tumor	Mast cells	33
+GSE207493	69	tumor	Myeloid cells	891
+GSE207493	69	tumor	NK cells	351
+GSE207493	69	tumor	Normal kidney epithelial	24
+GSE207493	69	tumor	Plasma cells	32
+GSE207493	69	tumor	T cells	1460
+GSE207493	69	tumor	Unresolved	20
+GSE207493	69	tumor	ccRCC tumor cells	2695
+GSE207493	70	tumor	B cells	108
+GSE207493	70	tumor	Doublet-like	39
+GSE207493	70	tumor	Endothelial cells	253
+GSE207493	70	tumor	Fibroblasts	52
+GSE207493	70	tumor	Mast cells	55
+GSE207493	70	tumor	Myeloid cells	616
+GSE207493	70	tumor	NK cells	757
+GSE207493	70	tumor	Normal kidney epithelial	12
+GSE207493	70	tumor	Plasma cells	183
+GSE207493	70	tumor	T cells	3937
+GSE207493	70	tumor	Unresolved	262
+GSE207493	70	tumor	ccRCC tumor cells	648
+GSE207493	71	tumor	B cells	52
+GSE207493	71	tumor	Doublet-like	77
+GSE207493	71	tumor	Endothelial cells	623
+GSE207493	71	tumor	Fibroblasts	570
+GSE207493	71	tumor	Mast cells	66
+GSE207493	71	tumor	Myeloid cells	730
+GSE207493	71	tumor	NK cells	452
+GSE207493	71	tumor	Normal kidney epithelial	5
+GSE207493	71	tumor	Plasma cells	49
+GSE207493	71	tumor	T cells	2082
+GSE207493	71	tumor	Unresolved	21
+GSE207493	71	tumor	ccRCC tumor cells	1446
+GSE207493	72	tumor	B cells	28
+GSE207493	72	tumor	Doublet-like	55
+GSE207493	72	tumor	Endothelial cells	929
+GSE207493	72	tumor	Fibroblasts	387
+GSE207493	72	tumor	Mast cells	16
+GSE207493	72	tumor	Myeloid cells	1251
+GSE207493	72	tumor	NK cells	1105
+GSE207493	72	tumor	Normal kidney epithelial	2
+GSE207493	72	tumor	Plasma cells	26
+GSE207493	72	tumor	T cells	2160
+GSE207493	72	tumor	Unresolved	29
+GSE207493	72	tumor	ccRCC tumor cells	505
+GSE207493	73	tumor	B cells	55
+GSE207493	73	tumor	Doublet-like	69
+GSE207493	73	tumor	Endothelial cells	186
+GSE207493	73	tumor	Fibroblasts	303
+GSE207493	73	tumor	Mast cells	84
+GSE207493	73	tumor	Myeloid cells	1152
+GSE207493	73	tumor	NK cells	658
+GSE207493	73	tumor	Normal kidney epithelial	21
+GSE207493	73	tumor	Plasma cells	29
+GSE207493	73	tumor	T cells	2621
+GSE207493	73	tumor	Unresolved	95
+GSE207493	73	tumor	ccRCC tumor cells	2368
+GSE210038	74	non-malignant kidney	B cells	4
+GSE210038	74	non-malignant kidney	Doublet-like	209
+GSE210038	74	non-malignant kidney	Endothelial cells	1299
+GSE210038	74	non-malignant kidney	Fibroblasts	300
+GSE210038	74	non-malignant kidney	Low quality	2
+GSE210038	74	non-malignant kidney	Mast cells	7
+GSE210038	74	non-malignant kidney	Myeloid cells	4
+GSE210038	74	non-malignant kidney	Normal kidney epithelial	4593
+GSE210038	74	non-malignant kidney	T cells	10
+GSE210038	74	non-malignant kidney	Unresolved	2576
+GSE210038	74	non-malignant kidney	ccRCC tumor cells	262
+GSE210038	75	non-malignant kidney	B cells	5
+GSE210038	75	non-malignant kidney	Doublet-like	44
+GSE210038	75	non-malignant kidney	Endothelial cells	3018
+GSE210038	75	non-malignant kidney	Fibroblasts	216
+GSE210038	75	non-malignant kidney	Mast cells	1
+GSE210038	75	non-malignant kidney	Myeloid cells	565
+GSE210038	75	non-malignant kidney	NK cells	1123
+GSE210038	75	non-malignant kidney	Normal kidney epithelial	314
+GSE210038	75	non-malignant kidney	Plasma cells	5
+GSE210038	75	non-malignant kidney	T cells	659
+GSE210038	75	non-malignant kidney	Unresolved	283
+GSE210038	75	non-malignant kidney	ccRCC tumor cells	24
+GSE210038	76	tumor	B cells	96
+GSE210038	76	tumor	Doublet-like	121
+GSE210038	76	tumor	Endothelial cells	1228
+GSE210038	76	tumor	Fibroblasts	674
+GSE210038	76	tumor	Mast cells	97
+GSE210038	76	tumor	Myeloid cells	381
+GSE210038	76	tumor	NK cells	908
+GSE210038	76	tumor	Normal kidney epithelial	9
+GSE210038	76	tumor	Plasma cells	78
+GSE210038	76	tumor	T cells	2229
+GSE210038	76	tumor	Unresolved	49
+GSE210038	76	tumor	ccRCC tumor cells	394
+GSE210038	77	tumor	B cells	41
+GSE210038	77	tumor	Doublet-like	183
+GSE210038	77	tumor	Endothelial cells	782
+GSE210038	77	tumor	Fibroblasts	389
+GSE210038	77	tumor	Mast cells	241
+GSE210038	77	tumor	Myeloid cells	525
+GSE210038	77	tumor	NK cells	433
+GSE210038	77	tumor	Normal kidney epithelial	3
+GSE210038	77	tumor	Plasma cells	30
+GSE210038	77	tumor	T cells	813
+GSE210038	77	tumor	Unresolved	122
+GSE210038	77	tumor	ccRCC tumor cells	181
+GSE210038	78	tumor	B cells	31
+GSE210038	78	tumor	Doublet-like	8
+GSE210038	78	tumor	Endothelial cells	5
+GSE210038	78	tumor	Fibroblasts	9
+GSE210038	78	tumor	Mast cells	1
+GSE210038	78	tumor	Myeloid cells	48
+GSE210038	78	tumor	NK cells	222
+GSE210038	78	tumor	Normal kidney epithelial	1
+GSE210038	78	tumor	Plasma cells	15
+GSE210038	78	tumor	T cells	4181
+GSE210038	78	tumor	ccRCC tumor cells	16
+GSE210038	79	tumor	B cells	2
+GSE210038	79	tumor	Doublet-like	57
+GSE210038	79	tumor	Endothelial cells	1060
+GSE210038	79	tumor	Fibroblasts	192
+GSE210038	79	tumor	Myeloid cells	302
+GSE210038	79	tumor	NK cells	1037
+GSE210038	79	tumor	Normal kidney epithelial	15
+GSE210038	79	tumor	Plasma cells	5
+GSE210038	79	tumor	T cells	2727
+GSE210038	79	tumor	Unresolved	44
+GSE210038	79	tumor	ccRCC tumor cells	254
+GSE210038	80	tumor	B cells	285
+GSE210038	80	tumor	Doublet-like	246
+GSE210038	80	tumor	Endothelial cells	443
+GSE210038	80	tumor	Fibroblasts	2096
+GSE210038	80	tumor	Mast cells	67
+GSE210038	80	tumor	Myeloid cells	284
+GSE210038	80	tumor	NK cells	749
+GSE210038	80	tumor	Normal kidney epithelial	1
+GSE210038	80	tumor	Plasma cells	58
+GSE210038	80	tumor	T cells	1733
+GSE210038	80	tumor	Unresolved	86
+GSE210038	80	tumor	ccRCC tumor cells	45
+GSE210038	81	tumor	B cells	74
+GSE210038	81	tumor	Doublet-like	17
+GSE210038	81	tumor	Endothelial cells	42
+GSE210038	81	tumor	Fibroblasts	55
+GSE210038	81	tumor	Mast cells	5
+GSE210038	81	tumor	Myeloid cells	253
+GSE210038	81	tumor	NK cells	435
+GSE210038	81	tumor	Normal kidney epithelial	46
+GSE210038	81	tumor	Plasma cells	34
+GSE210038	81	tumor	T cells	5135
+GSE210038	81	tumor	Unresolved	28
+GSE210038	81	tumor	ccRCC tumor cells	289
+GSE210038	82	tumor	B cells	4
+GSE210038	82	tumor	Doublet-like	58
+GSE210038	82	tumor	Endothelial cells	632
+GSE210038	82	tumor	Fibroblasts	1045
+GSE210038	82	tumor	Mast cells	179
+GSE210038	82	tumor	Myeloid cells	551
+GSE210038	82	tumor	NK cells	625
+GSE210038	82	tumor	Normal kidney epithelial	6
+GSE210038	82	tumor	Plasma cells	9
+GSE210038	82	tumor	T cells	1603
+GSE210038	82	tumor	Unresolved	30
+GSE210038	82	tumor	ccRCC tumor cells	545
+GSE222703	83	tumor	B cells	228
+GSE222703	83	tumor	Doublet-like	159
+GSE222703	83	tumor	Endothelial cells	189
+GSE222703	83	tumor	Fibroblasts	123
+GSE222703	83	tumor	Mast cells	178
+GSE222703	83	tumor	Myeloid cells	1696
+GSE222703	83	tumor	NK cells	764
+GSE222703	83	tumor	Normal kidney epithelial	794
+GSE222703	83	tumor	Plasma cells	109
+GSE222703	83	tumor	T cells	8991
+GSE222703	83	tumor	Unresolved	547
+GSE222703	83	tumor	ccRCC tumor cells	727
+GSE222703	84	non-malignant kidney	B cells	78
+GSE222703	84	non-malignant kidney	Doublet-like	61
+GSE222703	84	non-malignant kidney	Endothelial cells	112
+GSE222703	84	non-malignant kidney	Fibroblasts	55
+GSE222703	84	non-malignant kidney	Mast cells	119
+GSE222703	84	non-malignant kidney	Myeloid cells	2209
+GSE222703	84	non-malignant kidney	NK cells	802
+GSE222703	84	non-malignant kidney	Normal kidney epithelial	1189
+GSE222703	84	non-malignant kidney	Plasma cells	77
+GSE222703	84	non-malignant kidney	T cells	5432
+GSE222703	84	non-malignant kidney	Unresolved	717
+GSE222703	84	non-malignant kidney	ccRCC tumor cells	95
+GSE222703	85	tumor	B cells	212
+GSE222703	85	tumor	Doublet-like	28
+GSE222703	85	tumor	Endothelial cells	11
+GSE222703	85	tumor	Fibroblasts	29
+GSE222703	85	tumor	Mast cells	249
+GSE222703	85	tumor	Myeloid cells	1417
+GSE222703	85	tumor	NK cells	367
+GSE222703	85	tumor	Normal kidney epithelial	649
+GSE222703	85	tumor	Plasma cells	89
+GSE222703	85	tumor	T cells	1417
+GSE222703	85	tumor	Unresolved	155
+GSE222703	85	tumor	ccRCC tumor cells	778
+GSE222703	86	non-malignant kidney	B cells	399
+GSE222703	86	non-malignant kidney	Doublet-like	11
+GSE222703	86	non-malignant kidney	Endothelial cells	9
+GSE222703	86	non-malignant kidney	Fibroblasts	18
+GSE222703	86	non-malignant kidney	Mast cells	398
+GSE222703	86	non-malignant kidney	Myeloid cells	1560
+GSE222703	86	non-malignant kidney	NK cells	361
+GSE222703	86	non-malignant kidney	Normal kidney epithelial	1235
+GSE222703	86	non-malignant kidney	Plasma cells	142
+GSE222703	86	non-malignant kidney	T cells	1586
+GSE222703	86	non-malignant kidney	Unresolved	480
+GSE222703	86	non-malignant kidney	ccRCC tumor cells	211
+GSE222703	87	tumor	B cells	11
+GSE222703	87	tumor	Doublet-like	6
+GSE222703	87	tumor	Endothelial cells	3
+GSE222703	87	tumor	Fibroblasts	1
+GSE222703	87	tumor	Mast cells	26
+GSE222703	87	tumor	Myeloid cells	421
+GSE222703	87	tumor	NK cells	125
+GSE222703	87	tumor	Normal kidney epithelial	226
+GSE222703	87	tumor	Plasma cells	11
+GSE222703	87	tumor	T cells	404
+GSE222703	87	tumor	Unresolved	119
+GSE222703	87	tumor	ccRCC tumor cells	156
+GSE222703	88	non-malignant kidney	B cells	8
+GSE222703	88	non-malignant kidney	Doublet-like	7
+GSE222703	88	non-malignant kidney	Endothelial cells	4
+GSE222703	88	non-malignant kidney	Fibroblasts	1
+GSE222703	88	non-malignant kidney	Mast cells	21
+GSE222703	88	non-malignant kidney	Myeloid cells	441
+GSE222703	88	non-malignant kidney	NK cells	123
+GSE222703	88	non-malignant kidney	Normal kidney epithelial	298
+GSE222703	88	non-malignant kidney	Plasma cells	8
+GSE222703	88	non-malignant kidney	T cells	401
+GSE222703	88	non-malignant kidney	Unresolved	227
+GSE222703	88	non-malignant kidney	ccRCC tumor cells	52
+GSE224630	89	tumor	Doublet-like	357
+GSE224630	89	tumor	Endothelial cells	1086
+GSE224630	89	tumor	Fibroblasts	1625
+GSE224630	89	tumor	NK cells	3
+GSE224630	89	tumor	Normal kidney epithelial	3
+GSE224630	89	tumor	T cells	7
+GSE224630	89	tumor	ccRCC tumor cells	312
+GSE224630	90	tumor	Doublet-like	286
+GSE224630	90	tumor	Endothelial cells	622
+GSE224630	90	tumor	Fibroblasts	624
+GSE224630	90	tumor	Myeloid cells	1
+GSE224630	90	tumor	NK cells	11
+GSE224630	90	tumor	Normal kidney epithelial	34
+GSE224630	90	tumor	Plasma cells	1
+GSE224630	90	tumor	T cells	48
+GSE224630	90	tumor	Unresolved	31
+GSE224630	90	tumor	ccRCC tumor cells	3126
+GSE224630	91	tumor	Doublet-like	85
+GSE224630	91	tumor	Endothelial cells	419
+GSE224630	91	tumor	Fibroblasts	402
+GSE224630	91	tumor	Mast cells	2
+GSE224630	91	tumor	Myeloid cells	3
+GSE224630	91	tumor	NK cells	129
+GSE224630	91	tumor	Normal kidney epithelial	3
+GSE224630	91	tumor	T cells	55
+GSE224630	91	tumor	Unresolved	2
+GSE224630	91	tumor	ccRCC tumor cells	1269
+GSE224630	92	tumor	B cells	1441
+GSE224630	92	tumor	Doublet-like	227
+GSE224630	92	tumor	Endothelial cells	1507
+GSE224630	92	tumor	Fibroblasts	801
+GSE224630	92	tumor	Mast cells	5
+GSE224630	92	tumor	Myeloid cells	14
+GSE224630	92	tumor	NK cells	213
+GSE224630	92	tumor	Normal kidney epithelial	33
+GSE224630	92	tumor	Plasma cells	1073
+GSE224630	92	tumor	T cells	537
+GSE224630	92	tumor	Unresolved	206
+GSE224630	92	tumor	ccRCC tumor cells	2619
+GSE224630	93	tumor	B cells	6
+GSE224630	93	tumor	Doublet-like	88
+GSE224630	93	tumor	Endothelial cells	236
+GSE224630	93	tumor	Fibroblasts	343
+GSE224630	93	tumor	Low quality	30
+GSE224630	93	tumor	Mast cells	1
+GSE224630	93	tumor	Myeloid cells	21
+GSE224630	93	tumor	NK cells	39
+GSE224630	93	tumor	Normal kidney epithelial	57
+GSE224630	93	tumor	Plasma cells	4
+GSE224630	93	tumor	T cells	104
+GSE224630	93	tumor	Unresolved	100
+GSE224630	93	tumor	ccRCC tumor cells	3144
+GSE224630	94	tumor	Doublet-like	195
+GSE224630	94	tumor	Endothelial cells	278
+GSE224630	94	tumor	Fibroblasts	120
+GSE224630	94	tumor	Low quality	36
+GSE224630	94	tumor	Mast cells	1
+GSE224630	94	tumor	Myeloid cells	6
+GSE224630	94	tumor	NK cells	2
+GSE224630	94	tumor	Normal kidney epithelial	4
+GSE224630	94	tumor	T cells	136
+GSE224630	94	tumor	Unresolved	49
+GSE224630	94	tumor	ccRCC tumor cells	2390
+PRJNA705464	95	non-malignant kidney	B cells	137
+PRJNA705464	95	non-malignant kidney	Doublet-like	5
+PRJNA705464	95	non-malignant kidney	Endothelial cells	1275
+PRJNA705464	95	non-malignant kidney	Fibroblasts	81
+PRJNA705464	95	non-malignant kidney	Mast cells	2
+PRJNA705464	95	non-malignant kidney	Myeloid cells	947
+PRJNA705464	95	non-malignant kidney	NK cells	254
+PRJNA705464	95	non-malignant kidney	Normal kidney epithelial	413
+PRJNA705464	95	non-malignant kidney	Plasma cells	29
+PRJNA705464	95	non-malignant kidney	T cells	991
+PRJNA705464	95	non-malignant kidney	Unresolved	98
+PRJNA705464	95	non-malignant kidney	ccRCC tumor cells	10
+PRJNA705464	96	treated tumor bed	B cells	23
+PRJNA705464	96	treated tumor bed	Doublet-like	2
+PRJNA705464	96	treated tumor bed	Endothelial cells	13
+PRJNA705464	96	treated tumor bed	Fibroblasts	9
+PRJNA705464	96	treated tumor bed	Myeloid cells	197
+PRJNA705464	96	treated tumor bed	NK cells	124
+PRJNA705464	96	treated tumor bed	Plasma cells	28
+PRJNA705464	96	treated tumor bed	T cells	1245
+PRJNA705464	96	treated tumor bed	Unresolved	11
+PRJNA705464	97	treated tumor bed	B cells	13
+PRJNA705464	97	treated tumor bed	Doublet-like	3
+PRJNA705464	97	treated tumor bed	Endothelial cells	21
+PRJNA705464	97	treated tumor bed	Fibroblasts	9
+PRJNA705464	97	treated tumor bed	Myeloid cells	376
+PRJNA705464	97	treated tumor bed	NK cells	93
+PRJNA705464	97	treated tumor bed	Normal kidney epithelial	2
+PRJNA705464	97	treated tumor bed	Plasma cells	23
+PRJNA705464	97	treated tumor bed	T cells	1502
+PRJNA705464	97	treated tumor bed	Unresolved	29
+PRJNA705464	98	treated tumor bed	B cells	31
+PRJNA705464	98	treated tumor bed	Doublet-like	17
+PRJNA705464	98	treated tumor bed	Endothelial cells	64
+PRJNA705464	98	treated tumor bed	Fibroblasts	12
+PRJNA705464	98	treated tumor bed	Mast cells	2
+PRJNA705464	98	treated tumor bed	Myeloid cells	1654
+PRJNA705464	98	treated tumor bed	NK cells	200
+PRJNA705464	98	treated tumor bed	Plasma cells	40
+PRJNA705464	98	treated tumor bed	T cells	1520
+PRJNA705464	98	treated tumor bed	Unresolved	35
+PRJNA705464	98	treated tumor bed	ccRCC tumor cells	1
+PRJNA705464	99	non-malignant kidney	B cells	88
+PRJNA705464	99	non-malignant kidney	Doublet-like	2
+PRJNA705464	99	non-malignant kidney	Endothelial cells	487
+PRJNA705464	99	non-malignant kidney	Fibroblasts	11
+PRJNA705464	99	non-malignant kidney	Mast cells	3
+PRJNA705464	99	non-malignant kidney	Myeloid cells	352
+PRJNA705464	99	non-malignant kidney	NK cells	184
+PRJNA705464	99	non-malignant kidney	Normal kidney epithelial	188
+PRJNA705464	99	non-malignant kidney	Plasma cells	22
+PRJNA705464	99	non-malignant kidney	T cells	1188
+PRJNA705464	99	non-malignant kidney	Unresolved	65
+PRJNA705464	99	non-malignant kidney	ccRCC tumor cells	6
+PRJNA705464	100	tumor	B cells	25
+PRJNA705464	100	tumor	Doublet-like	14
+PRJNA705464	100	tumor	Endothelial cells	11
+PRJNA705464	100	tumor	Fibroblasts	32
+PRJNA705464	100	tumor	Mast cells	2
+PRJNA705464	100	tumor	Myeloid cells	630
+PRJNA705464	100	tumor	NK cells	75
+PRJNA705464	100	tumor	Normal kidney epithelial	12
+PRJNA705464	100	tumor	Plasma cells	47
+PRJNA705464	100	tumor	T cells	6612
+PRJNA705464	100	tumor	Unresolved	46
+PRJNA705464	100	tumor	ccRCC tumor cells	198
+PRJNA705464	101	tumor	B cells	18
+PRJNA705464	101	tumor	Doublet-like	11
+PRJNA705464	101	tumor	Endothelial cells	12
+PRJNA705464	101	tumor	Fibroblasts	49
+PRJNA705464	101	tumor	Mast cells	5
+PRJNA705464	101	tumor	Myeloid cells	1338
+PRJNA705464	101	tumor	NK cells	70
+PRJNA705464	101	tumor	Normal kidney epithelial	9
+PRJNA705464	101	tumor	Plasma cells	43
+PRJNA705464	101	tumor	T cells	6338
+PRJNA705464	101	tumor	Unresolved	34
+PRJNA705464	101	tumor	ccRCC tumor cells	102
+PRJNA705464	102	tumor	B cells	37
+PRJNA705464	102	tumor	Doublet-like	5
+PRJNA705464	102	tumor	Endothelial cells	18
+PRJNA705464	102	tumor	Fibroblasts	43
+PRJNA705464	102	tumor	Mast cells	2
+PRJNA705464	102	tumor	Myeloid cells	1254
+PRJNA705464	102	tumor	NK cells	73
+PRJNA705464	102	tumor	Normal kidney epithelial	1
+PRJNA705464	102	tumor	Plasma cells	83
+PRJNA705464	102	tumor	T cells	5675
+PRJNA705464	102	tumor	Unresolved	45
+PRJNA705464	102	tumor	ccRCC tumor cells	47
+PRJNA705464	103	non-malignant kidney	B cells	32
+PRJNA705464	103	non-malignant kidney	Doublet-like	17
+PRJNA705464	103	non-malignant kidney	Endothelial cells	1201
+PRJNA705464	103	non-malignant kidney	Fibroblasts	89
+PRJNA705464	103	non-malignant kidney	Mast cells	8
+PRJNA705464	103	non-malignant kidney	Myeloid cells	942
+PRJNA705464	103	non-malignant kidney	NK cells	231
+PRJNA705464	103	non-malignant kidney	Normal kidney epithelial	174
+PRJNA705464	103	non-malignant kidney	Plasma cells	8
+PRJNA705464	103	non-malignant kidney	T cells	1213
+PRJNA705464	103	non-malignant kidney	Unresolved	43
+PRJNA705464	103	non-malignant kidney	ccRCC tumor cells	24
+PRJNA705464	104	tumor	B cells	75
+PRJNA705464	104	tumor	Doublet-like	52
+PRJNA705464	104	tumor	Endothelial cells	63
+PRJNA705464	104	tumor	Fibroblasts	203
+PRJNA705464	104	tumor	Mast cells	39
+PRJNA705464	104	tumor	Myeloid cells	2390
+PRJNA705464	104	tumor	NK cells	337
+PRJNA705464	104	tumor	Normal kidney epithelial	19
+PRJNA705464	104	tumor	Plasma cells	16
+PRJNA705464	104	tumor	T cells	2471
+PRJNA705464	104	tumor	Unresolved	199
+PRJNA705464	104	tumor	ccRCC tumor cells	872
+PRJNA705464	105	tumor	B cells	98
+PRJNA705464	105	tumor	Doublet-like	63
+PRJNA705464	105	tumor	Endothelial cells	90
+PRJNA705464	105	tumor	Fibroblasts	305
+PRJNA705464	105	tumor	Mast cells	42
+PRJNA705464	105	tumor	Myeloid cells	2287
+PRJNA705464	105	tumor	NK cells	207
+PRJNA705464	105	tumor	Normal kidney epithelial	25
+PRJNA705464	105	tumor	Plasma cells	66
+PRJNA705464	105	tumor	T cells	2575
+PRJNA705464	105	tumor	Unresolved	71
+PRJNA705464	105	tumor	ccRCC tumor cells	1460
+PRJNA705464	106	tumor	B cells	48
+PRJNA705464	106	tumor	Doublet-like	69
+PRJNA705464	106	tumor	Endothelial cells	84
+PRJNA705464	106	tumor	Fibroblasts	280
+PRJNA705464	106	tumor	Mast cells	12
+PRJNA705464	106	tumor	Myeloid cells	2761
+PRJNA705464	106	tumor	NK cells	423
+PRJNA705464	106	tumor	Normal kidney epithelial	63
+PRJNA705464	106	tumor	Plasma cells	14
+PRJNA705464	106	tumor	T cells	1323
+PRJNA705464	106	tumor	Unresolved	277
+PRJNA705464	106	tumor	ccRCC tumor cells	964
+PRJNA705464	107	non-malignant kidney	B cells	78
+PRJNA705464	107	non-malignant kidney	Doublet-like	10
+PRJNA705464	107	non-malignant kidney	Endothelial cells	610
+PRJNA705464	107	non-malignant kidney	Fibroblasts	46
+PRJNA705464	107	non-malignant kidney	Mast cells	6
+PRJNA705464	107	non-malignant kidney	Myeloid cells	727
+PRJNA705464	107	non-malignant kidney	NK cells	235
+PRJNA705464	107	non-malignant kidney	Normal kidney epithelial	138
+PRJNA705464	107	non-malignant kidney	Plasma cells	22
+PRJNA705464	107	non-malignant kidney	T cells	739
+PRJNA705464	107	non-malignant kidney	Unresolved	21
+PRJNA705464	108	tumor	B cells	15
+PRJNA705464	108	tumor	Doublet-like	6
+PRJNA705464	108	tumor	Endothelial cells	17
+PRJNA705464	108	tumor	Fibroblasts	12
+PRJNA705464	108	tumor	Mast cells	6
+PRJNA705464	108	tumor	Myeloid cells	179
+PRJNA705464	108	tumor	NK cells	50
+PRJNA705464	108	tumor	Plasma cells	1
+PRJNA705464	108	tumor	T cells	973
+PRJNA705464	108	tumor	Unresolved	4
+PRJNA705464	108	tumor	ccRCC tumor cells	14
+PRJNA705464	109	tumor	B cells	92
+PRJNA705464	109	tumor	Doublet-like	32
+PRJNA705464	109	tumor	Endothelial cells	160
+PRJNA705464	109	tumor	Fibroblasts	289
+PRJNA705464	109	tumor	Mast cells	42
+PRJNA705464	109	tumor	Myeloid cells	1722
+PRJNA705464	109	tumor	NK cells	325
+PRJNA705464	109	tumor	Normal kidney epithelial	1
+PRJNA705464	109	tumor	Plasma cells	16
+PRJNA705464	109	tumor	T cells	3252
+PRJNA705464	109	tumor	Unresolved	25
+PRJNA705464	109	tumor	ccRCC tumor cells	59
+PRJNA705464	110	tumor	B cells	133
+PRJNA705464	110	tumor	Doublet-like	26
+PRJNA705464	110	tumor	Endothelial cells	94
+PRJNA705464	110	tumor	Fibroblasts	118
+PRJNA705464	110	tumor	Mast cells	98
+PRJNA705464	110	tumor	Myeloid cells	1779
+PRJNA705464	110	tumor	NK cells	675
+PRJNA705464	110	tumor	Normal kidney epithelial	2
+PRJNA705464	110	tumor	Plasma cells	35
+PRJNA705464	110	tumor	T cells	8185
+PRJNA705464	110	tumor	Unresolved	121
+PRJNA705464	110	tumor	ccRCC tumor cells	25
+PRJNA705464	111	non-malignant kidney	B cells	50
+PRJNA705464	111	non-malignant kidney	Doublet-like	15
+PRJNA705464	111	non-malignant kidney	Endothelial cells	474
+PRJNA705464	111	non-malignant kidney	Fibroblasts	33
+PRJNA705464	111	non-malignant kidney	Mast cells	5
+PRJNA705464	111	non-malignant kidney	Myeloid cells	1423
+PRJNA705464	111	non-malignant kidney	NK cells	733
+PRJNA705464	111	non-malignant kidney	Normal kidney epithelial	171
+PRJNA705464	111	non-malignant kidney	Plasma cells	18
+PRJNA705464	111	non-malignant kidney	T cells	2872
+PRJNA705464	111	non-malignant kidney	Unresolved	42
+PRJNA705464	112	tumor	B cells	26
+PRJNA705464	112	tumor	Doublet-like	20
+PRJNA705464	112	tumor	Endothelial cells	212
+PRJNA705464	112	tumor	Fibroblasts	76
+PRJNA705464	112	tumor	Mast cells	24
+PRJNA705464	112	tumor	Myeloid cells	831
+PRJNA705464	112	tumor	NK cells	532
+PRJNA705464	112	tumor	Normal kidney epithelial	2
+PRJNA705464	112	tumor	Plasma cells	35
+PRJNA705464	112	tumor	T cells	3176
+PRJNA705464	112	tumor	Unresolved	42
+PRJNA705464	112	tumor	ccRCC tumor cells	37
+PRJNA705464	113	tumor	B cells	14
+PRJNA705464	113	tumor	Doublet-like	1292
+PRJNA705464	113	tumor	Endothelial cells	586
+PRJNA705464	113	tumor	Fibroblasts	464
+PRJNA705464	113	tumor	Mast cells	37
+PRJNA705464	113	tumor	Myeloid cells	2112
+PRJNA705464	113	tumor	NK cells	307
+PRJNA705464	113	tumor	Plasma cells	19
+PRJNA705464	113	tumor	T cells	1905
+PRJNA705464	113	tumor	Unresolved	878
+PRJNA705464	113	tumor	ccRCC tumor cells	28
+PRJNA705464	114	tumor	B cells	46
+PRJNA705464	114	tumor	Doublet-like	54
+PRJNA705464	114	tumor	Endothelial cells	553
+PRJNA705464	114	tumor	Fibroblasts	384
+PRJNA705464	114	tumor	Mast cells	3
+PRJNA705464	114	tumor	Myeloid cells	1193
+PRJNA705464	114	tumor	NK cells	455
+PRJNA705464	114	tumor	Plasma cells	60
+PRJNA705464	114	tumor	T cells	2459
+PRJNA705464	114	tumor	Unresolved	23
+PRJNA705464	114	tumor	ccRCC tumor cells	14
+PRJNA705464	115	non-malignant kidney	B cells	23
+PRJNA705464	115	non-malignant kidney	Doublet-like	12
+PRJNA705464	115	non-malignant kidney	Endothelial cells	408
+PRJNA705464	115	non-malignant kidney	Fibroblasts	2
+PRJNA705464	115	non-malignant kidney	Mast cells	2
+PRJNA705464	115	non-malignant kidney	Myeloid cells	1332
+PRJNA705464	115	non-malignant kidney	NK cells	240
+PRJNA705464	115	non-malignant kidney	Normal kidney epithelial	159
+PRJNA705464	115	non-malignant kidney	Plasma cells	3
+PRJNA705464	115	non-malignant kidney	T cells	652
+PRJNA705464	115	non-malignant kidney	Unresolved	60
+PRJNA705464	115	non-malignant kidney	ccRCC tumor cells	8
+PRJNA705464	116	tumor	B cells	4
+PRJNA705464	116	tumor	Doublet-like	155
+PRJNA705464	116	tumor	Endothelial cells	1
+PRJNA705464	116	tumor	Fibroblasts	357
+PRJNA705464	116	tumor	Mast cells	10
+PRJNA705464	116	tumor	Myeloid cells	311
+PRJNA705464	116	tumor	NK cells	77
+PRJNA705464	116	tumor	Normal kidney epithelial	10
+PRJNA705464	116	tumor	Plasma cells	1
+PRJNA705464	116	tumor	T cells	925
+PRJNA705464	116	tumor	Unresolved	34
+PRJNA705464	116	tumor	ccRCC tumor cells	2689
+PRJNA705464	117	tumor	B cells	7
+PRJNA705464	117	tumor	Doublet-like	38
+PRJNA705464	117	tumor	Endothelial cells	18
+PRJNA705464	117	tumor	Fibroblasts	112
+PRJNA705464	117	tumor	Mast cells	6
+PRJNA705464	117	tumor	Myeloid cells	1439
+PRJNA705464	117	tumor	NK cells	44
+PRJNA705464	117	tumor	Normal kidney epithelial	11
+PRJNA705464	117	tumor	Plasma cells	1
+PRJNA705464	117	tumor	T cells	533
+PRJNA705464	117	tumor	Unresolved	14
+PRJNA705464	117	tumor	ccRCC tumor cells	1482
+PRJNA705464	118	tumor	Doublet-like	6
+PRJNA705464	118	tumor	Endothelial cells	4
+PRJNA705464	118	tumor	Fibroblasts	60
+PRJNA705464	118	tumor	Mast cells	10
+PRJNA705464	118	tumor	Myeloid cells	72
+PRJNA705464	118	tumor	NK cells	62
+PRJNA705464	118	tumor	T cells	730
+PRJNA705464	118	tumor	ccRCC tumor cells	25

@@ -1,0 +1,117 @@
+label_scope	gene_set	cell_type	n_genes_defined	n_genes_measured	raw_count_sum	gene_set_signal_fraction_raw_counts
+identity_resolved	CC34_ccA	B cells	24	24	13594	0.00200694976853051
+identity_resolved	CC34_ccA	Doublet-like	24	24	472994	0.0698304545252554
+identity_resolved	CC34_ccA	Endothelial cells	24	24	685721	0.10123639857485
+identity_resolved	CC34_ccA	Fibroblasts (fibroblastic)	24	24	25305	0.00373590289044171
+identity_resolved	CC34_ccA	Low quality	24	24	243	3.58752974660082e-05
+identity_resolved	CC34_ccA	Mast cells	24	24	15650	0.00231048726478612
+identity_resolved	CC34_ccA	Myeloid cells	24	24	503431	0.0743240200765842
+identity_resolved	CC34_ccA	NK cells	24	24	74526	0.0110026436993898
+identity_resolved	CC34_ccA	Normal kidney epithelial	24	24	143997	0.0212589926305053
+identity_resolved	CC34_ccA	Pericytes	24	24	2000275	0.295310537608311
+identity_resolved	CC34_ccA	Plasma cells	24	24	13057	0.00192766979017971
+identity_resolved	CC34_ccA	Stromal identity unspecified	24	24	120	1.77161962795102e-05
+identity_resolved	CC34_ccA	T cells	24	24	517452	0.0763940099768759
+identity_resolved	CC34_ccA	Unresolved	24	24	66761	0.0098562581651365
+identity_resolved	CC34_ccA	Vascular smooth muscle cells	24	24	485268	0.0716425261347113
+identity_resolved	CC34_ccA	ccRCC tumor cells	24	24	1755069	0.259109557400697
+identity_resolved	CC34_ccB	B cells	10	10	1643	0.00587230331536735
+identity_resolved	CC34_ccB	Doublet-like	10	10	17328	0.0619326061160593
+identity_resolved	CC34_ccB	Endothelial cells	10	10	27492	0.0982601112270719
+identity_resolved	CC34_ccB	Fibroblasts (fibroblastic)	10	10	2367	0.00845997683960713
+identity_resolved	CC34_ccB	Low quality	10	10	2	7.1482694039773e-06
+identity_resolved	CC34_ccB	Mast cells	10	10	486	0.00173702946516648
+identity_resolved	CC34_ccB	Myeloid cells	10	10	47067	0.1682237980185
+identity_resolved	CC34_ccB	NK cells	10	10	7452	0.0266344517992194
+identity_resolved	CC34_ccB	Normal kidney epithelial	10	10	5190	0.0185497591033211
+identity_resolved	CC34_ccB	Pericytes	10	10	6371	0.0227708121863697
+identity_resolved	CC34_ccB	Plasma cells	10	10	1264	0.00451770626331365
+identity_resolved	CC34_ccB	Stromal identity unspecified	10	10	3	1.07224041059659e-05
+identity_resolved	CC34_ccB	T cells	10	10	50922	0.182002087294666
+identity_resolved	CC34_ccB	Unresolved	10	10	3725	0.0133136517649077
+identity_resolved	CC34_ccB	Vascular smooth muscle cells	10	10	1871	0.00668720602742076
+identity_resolved	CC34_ccB	ccRCC tumor cells	10	10	106605	0.3810206299055
+identity_resolved	T	B cells	30	30	72353	0.00264415211806806
+identity_resolved	T	Doublet-like	30	30	1245607	0.045520909807892
+identity_resolved	T	Endothelial cells	30	30	701960	0.0256532420327983
+identity_resolved	T	Fibroblasts (fibroblastic)	30	30	68567	0.00250579213411431
+identity_resolved	T	Low quality	30	30	542	1.98074778930091e-05
+identity_resolved	T	Mast cells	30	30	45054	0.00164650573614693
+identity_resolved	T	Myeloid cells	30	30	2920014	0.106712385151803
+identity_resolved	T	NK cells	30	30	289861	0.010593017250084
+identity_resolved	T	Normal kidney epithelial	30	30	1116433	0.0408002250304905
+identity_resolved	T	Pericytes	30	30	583876	0.0213378431037982
+identity_resolved	T	Plasma cells	30	30	99446	0.00363427019658337
+identity_resolved	T	Stromal identity unspecified	30	30	248	9.06320021672743e-06
+identity_resolved	T	T cells	30	30	2474339	0.0904251200042626
+identity_resolved	T	Unresolved	30	30	327388	0.0119644475506208
+identity_resolved	T	Vascular smooth muscle cells	30	30	181220	0.00662271428740058
+identity_resolved	T	ccRCC tumor cells	30	30	17236495	0.629910504917828
+identity_resolved	D	B cells	30	30	36063	0.00537974787401279
+identity_resolved	D	Doublet-like	30	30	402864	0.0600977940691647
+identity_resolved	D	Endothelial cells	30	30	431381	0.0643518569625242
+identity_resolved	D	Fibroblasts (fibroblastic)	30	30	27719	0.00413502014030337
+identity_resolved	D	Low quality	30	30	83	1.23816397288928e-05
+identity_resolved	D	Mast cells	30	30	12902	0.00192467368412259
+identity_resolved	D	Myeloid cells	30	30	1296716	0.193439401719168
+identity_resolved	D	NK cells	30	30	105801	0.0157830104211637
+identity_resolved	D	Normal kidney epithelial	30	30	326385	0.0486889335290925
+identity_resolved	D	Pericytes	30	30	187204	0.027926415467562
+identity_resolved	D	Plasma cells	30	30	44573	0.00664923888717999
+identity_resolved	D	Stromal identity unspecified	30	30	92	1.37242271693752e-05
+identity_resolved	D	T cells	30	30	706358	0.105371931031582
+identity_resolved	D	Unresolved	30	30	108041	0.0161171655174615
+identity_resolved	D	Vascular smooth muscle cells	30	30	62514	0.00932561236159042
+identity_resolved	D	ccRCC tumor cells	30	30	2954778	0.440783092468174
+level1	CC34_ccA	B cells	24	24	13594	0.00200694976853051
+level1	CC34_ccA	Doublet-like	24	24	472994	0.0698304545252554
+level1	CC34_ccA	Endothelial cells	24	24	685721	0.10123639857485
+level1	CC34_ccA	Fibroblasts	24	24	2510968	0.370706682829743
+level1	CC34_ccA	Low quality	24	24	243	3.58752974660082e-05
+level1	CC34_ccA	Mast cells	24	24	15650	0.00231048726478612
+level1	CC34_ccA	Myeloid cells	24	24	503431	0.0743240200765842
+level1	CC34_ccA	NK cells	24	24	74526	0.0110026436993898
+level1	CC34_ccA	Normal kidney epithelial	24	24	143997	0.0212589926305053
+level1	CC34_ccA	Plasma cells	24	24	13057	0.00192766979017971
+level1	CC34_ccA	T cells	24	24	517452	0.0763940099768759
+level1	CC34_ccA	Unresolved	24	24	66761	0.0098562581651365
+level1	CC34_ccA	ccRCC tumor cells	24	24	1755069	0.259109557400697
+level1	CC34_ccB	B cells	10	10	1643	0.00587230331536735
+level1	CC34_ccB	Doublet-like	10	10	17328	0.0619326061160593
+level1	CC34_ccB	Endothelial cells	10	10	27492	0.0982601112270719
+level1	CC34_ccB	Fibroblasts	10	10	10612	0.0379287174575035
+level1	CC34_ccB	Low quality	10	10	2	7.1482694039773e-06
+level1	CC34_ccB	Mast cells	10	10	486	0.00173702946516648
+level1	CC34_ccB	Myeloid cells	10	10	47067	0.1682237980185
+level1	CC34_ccB	NK cells	10	10	7452	0.0266344517992194
+level1	CC34_ccB	Normal kidney epithelial	10	10	5190	0.0185497591033211
+level1	CC34_ccB	Plasma cells	10	10	1264	0.00451770626331365
+level1	CC34_ccB	T cells	10	10	50922	0.182002087294666
+level1	CC34_ccB	Unresolved	10	10	3725	0.0133136517649077
+level1	CC34_ccB	ccRCC tumor cells	10	10	106605	0.3810206299055
+level1	T	B cells	30	30	72353	0.00264415211806806
+level1	T	Doublet-like	30	30	1245607	0.045520909807892
+level1	T	Endothelial cells	30	30	701960	0.0256532420327983
+level1	T	Fibroblasts	30	30	833911	0.0304754127255298
+level1	T	Low quality	30	30	542	1.98074778930091e-05
+level1	T	Mast cells	30	30	45054	0.00164650573614693
+level1	T	Myeloid cells	30	30	2920014	0.106712385151803
+level1	T	NK cells	30	30	289861	0.010593017250084
+level1	T	Normal kidney epithelial	30	30	1116433	0.0408002250304905
+level1	T	Plasma cells	30	30	99446	0.00363427019658337
+level1	T	T cells	30	30	2474339	0.0904251200042626
+level1	T	Unresolved	30	30	327388	0.0119644475506208
+level1	T	ccRCC tumor cells	30	30	17236495	0.629910504917828
+level1	D	B cells	30	30	36063	0.00537974787401279
+level1	D	Doublet-like	30	30	402864	0.0600977940691647
+level1	D	Endothelial cells	30	30	431381	0.0643518569625242
+level1	D	Fibroblasts	30	30	277529	0.0414007721966252
+level1	D	Low quality	30	30	83	1.23816397288928e-05
+level1	D	Mast cells	30	30	12902	0.00192467368412259
+level1	D	Myeloid cells	30	30	1296716	0.193439401719168
+level1	D	NK cells	30	30	105801	0.0157830104211637
+level1	D	Normal kidney epithelial	30	30	326385	0.0486889335290925
+level1	D	Plasma cells	30	30	44573	0.00664923888717999
+level1	D	T cells	30	30	706358	0.105371931031582
+level1	D	Unresolved	30	30	108041	0.0161171655174615
+level1	D	ccRCC tumor cells	30	30	2954778	0.440783092468174

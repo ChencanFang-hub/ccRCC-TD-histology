@@ -1,0 +1,17 @@
+locus	GSM	n_peaks	max_signalValue	max_minus_log10_q
+Hnf4a_P1_promoter	GSM9003710	1	1902	999
+Hnf4a_AF320052_enhancer	GSM9003710	2	1842.4	999
+Hnf4g_promoter	GSM9003710	1	701	179.91
+Tgfbr2_promoter	GSM9003710	1	373	75.44
+Hnf4a_P1_promoter	GSM9003711	1	702	170.88
+Hnf4a_AF320052_enhancer	GSM9003711	2	661.8	170.4
+Hnf4g_promoter	GSM9003711	1	315	67.21
+Tgfbr2_promoter	GSM9003711	1	114	10.76
+Hnf4a_P1_promoter	GSM9003712	1	412	87.92
+Hnf4a_AF320052_enhancer	GSM9003712	1	808	191.34
+Hnf4g_promoter	GSM9003712	1	198	34.95
+Tgfbr2_promoter	GSM9003712	0	NA	NA
+Hnf4a_P1_promoter	GSM9003713	1	348	83.79
+Hnf4a_AF320052_enhancer	GSM9003713	2	432.4	112.89
+Hnf4g_promoter	GSM9003713	1	167	35.79
+Tgfbr2_promoter	GSM9003713	1	91	12.23

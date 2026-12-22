@@ -1,0 +1,24 @@
+Series	Accession or release	Original study	Platform	Samples (n)	Cells (n)	E10 (n)	D2 (n)	Study role	Figures
+Atlas	GSE156632	Zhang et al. · PMID 35605062	Single-cell RNA-seq	12	50565	—	—	Reference mapping and atlas annotation	1, S1–S2
+Atlas	GSE159115	Zhang et al. · PMID 34099557	Single-cell RNA-seq	13	22500	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE178481	Alchahin et al. · PMID 36180422	Single-cell RNA-seq	24	133080	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE202374	Chow et al. · PMID 37080610	Single-cell RNA-seq	5	24468	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE207493	Yu et al. · PMID 36607615	Single-cell RNA-seq	19	136168	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE210038	Davidson et al. · PMID 37335139	Single-cell RNA-seq	9	49392	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE222703	Massenet-Regad et al. · PMID 38025776	Single-cell RNA-seq	6	37845	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	GSE224630	Saout et al. · PMID 36801089	Single-cell RNA-seq	6	24920	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Atlas	PRJNA705464 · HCA processed object	Krishna et al. · PMID 33861994	Single-cell RNA-seq	24	114434	—	—	Atlas and tumor-cell program discovery	1–5, S1–S8
+Replication	GSE152938	Su et al. · PMID 34722263	Single-cell RNA-seq	—	—	2	2	External neighborhood analysis	2, S4–S5
+Replication	GSE202813	Mei et al. · PMID 38281962	Single-cell RNA-seq	—	—	1	1	External neighborhood analysis and primary–metastasis comparison	2, S4–S5
+Replication	GSE227898	Wu et al. · PMID 36973268	Single-cell RNA-seq	—	—	21	19	External neighborhood analysis	2, S4–S5
+Replication	GSE237425	Xu et al. · PMID 39516665	Single-cell RNA-seq	—	—	0	0	Screened for neighborhood analysis. No eligible comparison.	S5D (screening)
+Replication	GSE242299	Zvirblyte et al. · PMID 38942917	Single-cell RNA-seq	—	—	2	2	External neighborhood analysis	2, S4–S5
+Replication	GSE254444	Rowe et al. · PMID 41513925	Single-cell RNA-seq	—	—	1	1	External neighborhood analysis	2, S4–S5
+Replication	GSE264586	Msaouel et al. · PMID 39794332	Single-cell RNA-seq	—	—	6	6	External neighborhood analysis and primary–metastasis comparison	2, S4–S5
+Replication	GSE294109	Vuong et al. · PMID 42242232	Single-cell RNA-seq	—	—	1	1	External neighborhood analysis	2, S4–S5
+Replication	GSE328575	GEO series record, GSE328575	Single-cell RNA-seq	—	—	6	7	External neighborhood analysis	2, S4–S5
+Replication	10.17632/g67bkbnhhg.1	Li et al. · PMID 36423636	Single-cell RNA-seq	—	—	6	4	External neighborhood analysis and primary–metastasis comparison	2, S4–S5
+Replication	PRJNA768891	Long et al. · PMID 35853872	Single-cell RNA-seq	—	—	4	4	External neighborhood analysis	2, S4–S5
+Replication	10.17632/nc9bc8dn4m.1	Obradovic et al. · PMID 34019793	Single-cell RNA-seq	—	—	0	0	Screened for neighborhood analysis. No eligible comparison.	S5D (screening)
+Replication	SCP1288	Bi et al. · PMID 33711272	Single-cell RNA-seq	—	—	3	1	External neighborhood analysis	2, S4–S5
+Replication	Zenodo 8063124	Hu et al. · PMID 38361033	Single-nucleus RNA-seq	—	—	19	17	External neighborhood analysis	2, S4–S5

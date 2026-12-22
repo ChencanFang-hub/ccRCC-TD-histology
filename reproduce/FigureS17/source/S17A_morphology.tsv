@@ -1,0 +1,211 @@
+cohort	group	readout	column	target	rho	P	FDR	n
+TCGA	Tissue	Clear-cell tumor	composition::clear_cell_tumor_tissue_fraction	T	0.229573286151598	2.5580302070551e-07	1.53481812423306e-06	493
+TCGA	Tissue	Clear-cell tumor	composition::clear_cell_tumor_tissue_fraction	D	-0.190876184180803	1.98411160864405e-05	8.01275841952405e-05	493
+TCGA	Tissue	Clear-cell tumor	composition::clear_cell_tumor_tissue_fraction	E10 tip-like EC, share of all cells	0.319888224229149	3.42059232995794e-13	6.53022172082879e-12	493
+TCGA	Tissue	Clear-cell tumor	composition::clear_cell_tumor_tissue_fraction	D2 VCAN+ CAF, share of all cells	-0.206365881718938	3.83260971753178e-06	1.71244263974824e-05	493
+TCGA	Tissue	Clear-cell tumor	composition::clear_cell_tumor_tissue_fraction	Grade	-0.292546887491242	4.3767150853591e-11	5.40653039956124e-10	488
+TCGA	Tissue	Eosinophilic tumor	composition::eosinophilic_highgrade_like_tumor_tissue_fraction	T	-0.112561524503228	0.0123885302366746	0.0247770604733492	493
+TCGA	Tissue	Eosinophilic tumor	composition::eosinophilic_highgrade_like_tumor_tissue_fraction	D	0.107745907732425	0.0167000731774357	0.0318819578841955	493
+TCGA	Tissue	Eosinophilic tumor	composition::eosinophilic_highgrade_like_tumor_tissue_fraction	E10 tip-like EC, share of all cells	-0.288313047464887	6.82797803207583e-11	7.96597437075514e-10	493
+TCGA	Tissue	Eosinophilic tumor	composition::eosinophilic_highgrade_like_tumor_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0922500000484611	0.0406138714503904	0.0682313040366559	493
+TCGA	Tissue	Eosinophilic tumor	composition::eosinophilic_highgrade_like_tumor_tissue_fraction	Grade	0.336759397604962	2.09602459939949e-14	4.89072406526548e-13	488
+TCGA	Tissue	Other tumor	composition::other_tumor_tissue_fraction	T	-0.140246252987919	0.00179927155051845	0.00449817887629613	493
+TCGA	Tissue	Other tumor	composition::other_tumor_tissue_fraction	D	0.102831495122929	0.0224015108426594	0.0412659410259515	493
+TCGA	Tissue	Other tumor	composition::other_tumor_tissue_fraction	E10 tip-like EC, share of all cells	-0.127083325665139	0.00471316068771688	0.0105294015363888	493
+TCGA	Tissue	Other tumor	composition::other_tumor_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0950494730599304	0.0348702192274884	0.0595345206322973	493
+TCGA	Tissue	Other tumor	composition::other_tumor_tissue_fraction	Grade	-0.0184005475973001	0.685129647000583	0.737831927539089	488
+TCGA	Tissue	Tumor total	composition::total_tumor_tissue_fraction	T	0.098877033627535	0.0281467273282517	0.050091633380787	493
+TCGA	Tissue	Tumor total	composition::total_tumor_tissue_fraction	D	-0.0899722093852977	0.0458591723339961	0.0749524319826474	493
+TCGA	Tissue	Tumor total	composition::total_tumor_tissue_fraction	E10 tip-like EC, share of all cells	0.0742870539821151	0.0994490942498768	0.146044124422896	493
+TCGA	Tissue	Tumor total	composition::total_tumor_tissue_fraction	D2 VCAN+ CAF, share of all cells	-0.162586889173409	0.000288962985799347	0.00089238569143916	493
+TCGA	Tissue	Tumor total	composition::total_tumor_tissue_fraction	Grade	-0.153655452233845	0.000659458295432073	0.0018970718087772	488
+TCGA	Tissue	Stroma	composition::stroma_tissue_fraction	T	0.00465042529739356	0.917967222045137	0.922359409710424	493
+TCGA	Tissue	Stroma	composition::stroma_tissue_fraction	D	0.0238597313169298	0.59715064937926	0.670596985933928	493
+TCGA	Tissue	Stroma	composition::stroma_tissue_fraction	E10 tip-like EC, share of all cells	0.075086266595923	0.0958519037076107	0.141752815342241	493
+TCGA	Tissue	Stroma	composition::stroma_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0486089872917997	0.281394597740201	0.353849494164325	493
+TCGA	Tissue	Stroma	composition::stroma_tissue_fraction	Grade	0.0341895907404959	0.451115768256096	0.526301729632113	488
+TCGA	Tissue	Fibrous/myxoid stroma	composition::stroma_fibrous_myxoid_tissue_fraction	T	-0.125876254045712	0.00512686860799802	0.0113330779755746	493
+TCGA	Tissue	Fibrous/myxoid stroma	composition::stroma_fibrous_myxoid_tissue_fraction	D	0.105431418415795	0.0192041457039858	0.0357203163628098	493
+TCGA	Tissue	Fibrous/myxoid stroma	composition::stroma_fibrous_myxoid_tissue_fraction	E10 tip-like EC, share of all cells	-0.0850173558801171	0.0592523631629752	0.0908247902498161	493
+TCGA	Tissue	Fibrous/myxoid stroma	composition::stroma_fibrous_myxoid_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0888581903256869	0.0486249380014134	0.0779483738953956	493
+TCGA	Tissue	Fibrous/myxoid stroma	composition::stroma_fibrous_myxoid_tissue_fraction	Grade	0.179389898235111	6.74625174555686e-05	0.000228502075252732	488
+TCGA	Tissue	Dense fibrous stroma	composition::stroma_dense_fibrous_tissue_fraction	T	0.017296329042508	0.701649611739019	0.747951362767482	493
+TCGA	Tissue	Dense fibrous stroma	composition::stroma_dense_fibrous_tissue_fraction	D	0.0690123308368768	0.125952987494549	0.183681440096218	493
+TCGA	Tissue	Dense fibrous stroma	composition::stroma_dense_fibrous_tissue_fraction	E10 tip-like EC, share of all cells	0.087443359501731	0.0523375116793906	0.0826381763358799	493
+TCGA	Tissue	Dense fibrous stroma	composition::stroma_dense_fibrous_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.106643228568535	0.0178550091996223	0.0337797471344206	493
+TCGA	Tissue	Dense fibrous stroma	composition::stroma_dense_fibrous_tissue_fraction	Grade	-0.0223022972795428	0.623092990010672	0.688681725801269	488
+TCGA	Tissue	Loose/hyalinised stroma	composition::stroma_loose_hyalinised_tissue_fraction	T	0.0452577161690605	0.315934477861349	0.39027200206402	493
+TCGA	Tissue	Loose/hyalinised stroma	composition::stroma_loose_hyalinised_tissue_fraction	D	-0.147483085987009	0.00102228568540179	0.00278805186927761	493
+TCGA	Tissue	Loose/hyalinised stroma	composition::stroma_loose_hyalinised_tissue_fraction	E10 tip-like EC, share of all cells	0.179570456413319	6.08144487829989e-05	0.000212850570740496	493
+TCGA	Tissue	Loose/hyalinised stroma	composition::stroma_loose_hyalinised_tissue_fraction	D2 VCAN+ CAF, share of all cells	-0.112141556963444	0.0127208780918235	0.0252017396158767	493
+TCGA	Tissue	Loose/hyalinised stroma	composition::stroma_loose_hyalinised_tissue_fraction	Grade	-0.141801901919698	0.00168742757091442	0.00426939505894009	488
+TCGA	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	T	0.0161731214264752	0.72018359186907	0.760936082805565	493
+TCGA	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	D	0.0524045325930926	0.24547360571407	0.320182963974874	493
+TCGA	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	E10 tip-like EC, share of all cells	-0.00513454816557235	0.909462277071891	0.918207106659121	493
+TCGA	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0973760611188657	0.0306374028370904	0.0531723520313139	493
+TCGA	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	Grade	-0.00279207914376413	0.950944299834903	0.950944299834903	488
+TCGA	Tissue	Haemorrhage	composition::hemorrhage_tissue_fraction	T	-0.0175001491074758	0.698304894777482	0.747951362767482	493
+TCGA	Tissue	Haemorrhage	composition::hemorrhage_tissue_fraction	D	0.0189346907764142	0.674932046176892	0.730596544830656	493
+TCGA	Tissue	Haemorrhage	composition::hemorrhage_tissue_fraction	E10 tip-like EC, share of all cells	-0.0365313994477718	0.418319684881263	0.499131442187871	493
+TCGA	Tissue	Haemorrhage	composition::hemorrhage_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.060071986458364	0.182981295783796	0.252803106017087	493
+TCGA	Tissue	Haemorrhage	composition::hemorrhage_tissue_fraction	Grade	-0.00847155898962266	0.851922298534146	0.868464479088208	488
+TCGA	Tissue	Necrosis	composition::necrosis_tissue_fraction	T	-0.228590985386999	2.88593863493515e-07	1.59486082456942e-06	493
+TCGA	Tissue	Necrosis	composition::necrosis_tissue_fraction	D	0.105416814405416	0.0192209321380834	0.0357203163628098	493
+TCGA	Tissue	Necrosis	composition::necrosis_tissue_fraction	E10 tip-like EC, share of all cells	-0.258452086262735	5.77220720185719e-09	4.84865404956004e-08	493
+TCGA	Tissue	Necrosis	composition::necrosis_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.101957228835136	0.0235757230808009	0.0426801883359326	493
+TCGA	Tissue	Necrosis	composition::necrosis_tissue_fraction	Grade	0.258766384465894	6.60125877338987e-09	5.33178593235335e-08	488
+TCGA	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	T	-0.136139069950244	0.00245186465189937	0.00591202836179746	493
+TCGA	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	D	0.0537253708590884	0.233760065593779	0.306810086091835	493
+TCGA	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	E10 tip-like EC, share of all cells	-0.150993815405475	0.000769889174176285	0.0021556896876936	493
+TCGA	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.0884075368021911	0.0497827748386969	0.0791998690615632	493
+TCGA	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	Grade	0.109967794003237	0.0150816197741415	0.0290563316749516	488
+TCGA	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	T	-0.090542523584431	0.046042208217912	0.0749524319826474	486
+TCGA	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	D	0.230256857759557	2.8644472965937e-07	1.59486082456942e-06	486
+TCGA	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	E10 tip-like EC, share of all cells	-0.202356600622158	6.91969912472047e-06	3.02736836706521e-05	486
+TCGA	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	D2 VCAN+ CAF, share of all cells	0.186529021453554	3.50513824933303e-05	0.000128715911363374	486
+TCGA	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	Grade	0.47756491689591	7.90678085245016e-29	8.30211989507267e-27	482
+TCGA	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	T	0.142821883675839	0.00159589526980437	0.00413750625504835	486
+TCGA	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	D	-0.22668280733721	4.41033926481489e-07	2.31542811402782e-06	486
+TCGA	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	E10 tip-like EC, share of all cells	0.0213278994469677	0.639051879554884	0.70262248537448	486
+TCGA	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	D2 VCAN+ CAF, share of all cells	-0.285944993661076	1.34393505491125e-10	1.41113180765681e-09	486
+TCGA	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	Grade	-0.158641547760581	0.000472260192750636	0.00141678057825191	482
+TCGA	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	T	0.0665553859606619	0.142484491283249	0.202173940334339	487
+TCGA	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	D	-0.150328588903488	0.000875134050322242	0.00241813356010093	487
+TCGA	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	E10 tip-like EC, share of all cells	0.0608534986864647	0.180014159947209	0.250350818469628	487
+TCGA	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	D2 VCAN+ CAF, share of all cells	-0.142136483063091	0.00166315199104126	0.00425929168437396	487
+TCGA	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	Grade	-0.0663678645649213	0.145279125528218	0.204755814502857	483
+TCGA	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	T	0.0566056138485699	0.212882126010254	0.28743083851599	486
+TCGA	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	D	-0.056526896718264	0.213520051469021	0.28743083851599	486
+TCGA	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	E10 tip-like EC, share of all cells	0.197872337645265	1.11044668335812e-05	4.75905721439195e-05	486
+TCGA	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	D2 VCAN+ CAF, share of all cells	-0.0936969583878564	0.0389407092874751	0.0659479754062078	486
+TCGA	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	Grade	-0.187167704703537	3.54796675942603e-05	0.000128715911363374	482
+TCGA	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	T	-0.0139561917739553	0.758925111001353	0.792906832389473	486
+TCGA	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	D	0.0301098250320997	0.507827520724063	0.58275289263417	486
+TCGA	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	E10 tip-like EC, share of all cells	-0.111537208087375	0.0138847084529418	0.0272503623842784	486
+TCGA	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	D2 VCAN+ CAF, share of all cells	0.0356919463124082	0.432413995376609	0.510151342860045	486
+TCGA	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	Grade	0.179664377274049	7.29293203204866e-05	0.000243097734401622	482
+TCGA	Vessels	Vessel area	A1_raw_argmax_PctPos	T	0.158595011976429	0.000430903460126318	0.00131144531342792	489
+TCGA	Vessels	Vessel area	A1_raw_argmax_PctPos	D	-0.221670973528706	7.38069994767459e-07	3.78035850978455e-06	489
+TCGA	Vessels	Vessel area	A1_raw_argmax_PctPos	E10 tip-like EC, share of all cells	0.488757653317789	9.98504803124207e-31	2.09686008656083e-28	489
+TCGA	Vessels	Vessel area	A1_raw_argmax_PctPos	D2 VCAN+ CAF, share of all cells	-0.135982241634459	0.0025839374768156	0.00598482674472808	489
+TCGA	Vessels	Vessel area	A1_raw_argmax_PctPos	Grade	-0.320108804863653	5.10850644449368e-13	8.93988627786395e-12	485
+TCGA	Vessels	Vessel density	A2_object_density	T	0.185819887645293	3.55501088527413e-05	0.000128715911363374	489
+TCGA	Vessels	Vessel density	A2_object_density	D	-0.213463681761551	1.90427565520124e-06	8.88661972427246e-06	489
+TCGA	Vessels	Vessel density	A2_object_density	E10 tip-like EC, share of all cells	0.376094965794826	7.0739293728939e-18	2.97105033661544e-16	489
+TCGA	Vessels	Vessel density	A2_object_density	D2 VCAN+ CAF, share of all cells	-0.143859488882549	0.00142430645042373	0.00378613107074663	489
+TCGA	Vessels	Vessel density	A2_object_density	Grade	-0.285809740566616	1.4333753616128e-10	1.4333753616128e-09	485
+TCGA	Vessels	Width, median	B1_width_P50	T	-0.0146753976257277	0.746410382504938	0.783730901630185	488
+TCGA	Vessels	Width, median	B1_width_P50	D	0.0525002635140176	0.247030190783997	0.320224321386663	488
+TCGA	Vessels	Width, median	B1_width_P50	E10 tip-like EC, share of all cells	0.136172563379544	0.00257412557033305	0.00598482674472808	488
+TCGA	Vessels	Width, median	B1_width_P50	D2 VCAN+ CAF, share of all cells	-0.0162019832390641	0.721077526087178	0.760936082805565	488
+TCGA	Vessels	Width, median	B1_width_P50	Grade	-0.0420713725652296	0.355701957543676	0.431776942683075	484
+TCGA	Vessels	Width, P90	B1_width_P90	T	-0.0493267970634107	0.276801663037247	0.350170778541096	488
+TCGA	Vessels	Width, P90	B1_width_P90	D	0.0970548445487546	0.0320668744516403	0.055197078974135	488
+TCGA	Vessels	Width, P90	B1_width_P90	E10 tip-like EC, share of all cells	0.0916008100879819	0.0431151675266886	0.071858612544481	488
+TCGA	Vessels	Width, P90	B1_width_P90	D2 VCAN+ CAF, share of all cells	0.0501522982518142	0.268832484930915	0.342150435366619	488
+TCGA	Vessels	Width, P90	B1_width_P90	Grade	0.0516207857639528	0.257014158426698	0.329103495546381	484
+TCGA	Vessels	Size inequality	D2_object_area_Gini	T	-0.139300897541575	0.00203951497165317	0.00498021097729263	488
+TCGA	Vessels	Size inequality	D2_object_area_Gini	D	0.164651505487116	0.0002592917391258	0.000825019169945726	488
+TCGA	Vessels	Size inequality	D2_object_area_Gini	E10 tip-like EC, share of all cells	-0.0106777009518346	0.813991477770189	0.840497738812127	488
+TCGA	Vessels	Size inequality	D2_object_area_Gini	D2 VCAN+ CAF, share of all cells	0.163455468332108	0.000287840250726382	0.00089238569143916	488
+TCGA	Vessels	Size inequality	D2_object_area_Gini	Grade	0.09858002654662	0.0301254583157984	0.0527195520526472	484
+TCGA	Vessels	Spacing variability	E3_nearest_neighbor_CV	T	-0.228860720776207	3.3000441316994e-07	1.77694684014583e-06	487
+TCGA	Vessels	Spacing variability	E3_nearest_neighbor_CV	D	0.251345860621452	1.87687686888395e-08	1.40765765166296e-07	487
+TCGA	Vessels	Spacing variability	E3_nearest_neighbor_CV	E10 tip-like EC, share of all cells	-0.381366136841838	2.63006821091822e-18	1.38078581073207e-16	487
+TCGA	Vessels	Spacing variability	E3_nearest_neighbor_CV	D2 VCAN+ CAF, share of all cells	0.253195821577572	1.46369069929132e-08	1.1384260994488e-07	487
+TCGA	Vessels	Spacing variability	E3_nearest_neighbor_CV	Grade	0.333981739354154	4.75327381023612e-14	9.98187500149585e-13	483
+TCGA	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	T	-0.310386935332943	6.90116588961853e-12	9.66163224546594e-11	467
+TCGA	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	D	0.320051776439458	1.38993217373973e-12	2.24527504988726e-11	467
+TCGA	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	E10 tip-like EC, share of all cells	-0.267166027001889	4.49196690528324e-09	3.93047104212284e-08	467
+TCGA	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	D2 VCAN+ CAF, share of all cells	0.347774275272414	1.00849768636616e-14	3.02549305909848e-13	467
+TCGA	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	Grade	0.216810357970077	2.49282267520008e-06	1.13802774302612e-05	463
+TCGA	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	T	0.344695895894764	1.78636502662768e-14	4.68920819489766e-13	467
+TCGA	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	D	-0.353967205898536	3.13206044994257e-15	1.0962211574799e-13	467
+TCGA	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	E10 tip-like EC, share of all cells	0.420083494575044	2.16698693203724e-21	1.51689085242607e-19	467
+TCGA	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	D2 VCAN+ CAF, share of all cells	-0.312714424375929	4.71659630237002e-12	7.07489445355503e-11	467
+TCGA	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	Grade	-0.237888145870106	2.22547995689768e-07	1.37456114984857e-06	463
+CPTAC	Tissue	Tumor total	composition::total_tumor_tissue_fraction	T	0.228851501102278	0.00153777261764954	0.00403665312133004	189
+CPTAC	Tissue	Tumor total	composition::total_tumor_tissue_fraction	D	-0.416960378744832	2.39743620700912e-09	2.18896349335615e-08	189
+CPTAC	Tissue	Tumor total	composition::total_tumor_tissue_fraction	E10 tip-like EC, share of all cells	0.0327001919326772	0.655098552637187	0.716514041946923	189
+CPTAC	Tissue	Tumor total	composition::total_tumor_tissue_fraction	D2 VCAN+ CAF, share of all cells	-0.450611136953614	7.70592744388413e-11	8.51707770113509e-10	189
+CPTAC	Tissue	Tumor total	composition::total_tumor_tissue_fraction	Grade	-0.0380863065824424	0.617812599539305	0.686458443932561	174
+CPTAC	Tissue	Stroma	composition::stroma_tissue_fraction	T	-0.161333187667821	0.0265684906731907	0.0476870345416243	189
+CPTAC	Tissue	Stroma	composition::stroma_tissue_fraction	D	0.307498816045858	1.67655460229557e-05	6.90346012709942e-05	189
+CPTAC	Tissue	Stroma	composition::stroma_tissue_fraction	E10 tip-like EC, share of all cells	0.0875816884642634	0.230774669578401	0.304796733405435	189
+CPTAC	Tissue	Stroma	composition::stroma_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.377387990605438	8.6469570419229e-08	5.50260902667821e-07	189
+CPTAC	Tissue	Stroma	composition::stroma_tissue_fraction	Grade	-0.00910872608762663	0.905046562843266	0.918163179696067	174
+CPTAC	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	T	-0.0832145177009697	0.254954848328107	0.328469436496335	189
+CPTAC	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	D	0.223748790774528	0.00196835474788389	0.00486299408300726	189
+CPTAC	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	E10 tip-like EC, share of all cells	-0.139293730382773	0.0559277710999259	0.086359058316062	189
+CPTAC	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.299958628029544	2.74849811450382e-05	0.00010688603778626	189
+CPTAC	Tissue	Normal kidney	composition::normal_kidney_tissue_fraction	Grade	0.0528806455001738	0.488308939109254	0.563433391279909	174
+CPTAC	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	T	-0.133568313970432	0.0669070537228701	0.10108259914966	189
+CPTAC	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	D	0.302244539446825	2.36939438667984e-05	9.38816643778804e-05	189
+CPTAC	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	E10 tip-like EC, share of all cells	-0.125774019084169	0.0846192812700995	0.126028716785255	189
+CPTAC	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	D2 VCAN+ CAF, share of all cells	0.190025231738456	0.00881901268350169	0.0187069966013672	189
+CPTAC	Tissue	Necrosis/hemorrhage	composition::necrosis_hemorrhage_tissue_fraction	Grade	0.293379018257891	8.53531723696955e-05	0.000280065096838063	174
+CPTAC	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	T	-0.110572570155113	0.132979959581759	0.191755714871126	186
+CPTAC	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	D	0.233995216537911	0.00130671111308992	0.00351806838139593	186
+CPTAC	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	E10 tip-like EC, share of all cells	-0.188924373744108	0.00980832267326001	0.0201936055037706	186
+CPTAC	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	D2 VCAN+ CAF, share of all cells	0.200973476495298	0.00594941127634495	0.0128801687426025	186
+CPTAC	Tumor cells	Nuclear size	nuclear::tumor_nuclear_area_um2	Grade	0.445339731661748	7.39653014107647e-10	7.060324225573e-09	174
+CPTAC	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	T	0.214316818111885	0.00330980859077017	0.00755499787023625	186
+CPTAC	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	D	-0.190188774249495	0.00931912428882274	0.0193763970361661	186
+CPTAC	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	E10 tip-like EC, share of all cells	-0.134997132720093	0.0661917902551654	0.100726637344817	186
+CPTAC	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	D2 VCAN+ CAF, share of all cells	-0.202888726228385	0.0054808305750526	0.0119893168829276	186
+CPTAC	Tumor cells	Nuclear roundness	nuclear::tumor_nuclear_circularity	Grade	0.201559037476748	0.00765290303114981	0.0163990779238925	174
+CPTAC	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	T	0.0884213588675314	0.230089109590653	0.304796733405435	186
+CPTAC	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	D	-0.219644000225677	0.0025934249227155	0.00598482674472808	186
+CPTAC	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	E10 tip-like EC, share of all cells	-0.0138450054991206	0.851224100019822	0.868464479088208	186
+CPTAC	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	D2 VCAN+ CAF, share of all cells	-0.183404362650022	0.0122198356875783	0.0246746682153023	186
+CPTAC	Tumor cells	Nuclear density	nuclear::nuclear_density_per_mm2	Grade	-0.0800359187511484	0.293800016325652	0.365076943363236	174
+CPTAC	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	T	0.0404953167761517	0.583153301937409	0.658398889284171	186
+CPTAC	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	D	-0.14138627155705	0.054237656067033	0.0843696872153847	186
+CPTAC	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	E10 tip-like EC, share of all cells	0.0636517490407433	0.388072762727334	0.468363679153679	186
+CPTAC	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	D2 VCAN+ CAF, share of all cells	-0.0585419298891785	0.427367656925957	0.507046372624017	186
+CPTAC	Tumor cells	Clear cytoplasm	nuclear::clear_cytoplasm_fraction	Grade	-0.0177195306265553	0.816483517703209	0.840497738812127	174
+CPTAC	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	T	-0.110477460382584	0.133315877958021	0.191755714871126	186
+CPTAC	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	D	0.0997002177267832	0.175755765664702	0.246058071930583	186
+CPTAC	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	E10 tip-like EC, share of all cells	0.0526488537873737	0.475419308178506	0.551591462527548	186
+CPTAC	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	D2 VCAN+ CAF, share of all cells	0.0385856617355669	0.601053920223058	0.671390017270437	186
+CPTAC	Tumor cells	Cytoplasmic eosin	nuclear::cytoplasm_E_mean	Grade	-0.152421377645397	0.0446611904938361	0.073849212627603	174
+CPTAC	Vessels	Vessel area	A1_raw_argmax_PctPos	T	0.159926814676704	0.028786750919824	0.0508001486820423	187
+CPTAC	Vessels	Vessel area	A1_raw_argmax_PctPos	D	-0.248622728557324	0.000601131829523449	0.00175330116944339	187
+CPTAC	Vessels	Vessel area	A1_raw_argmax_PctPos	E10 tip-like EC, share of all cells	0.365370569516881	2.72187832576255e-07	1.58776235669482e-06	187
+CPTAC	Vessels	Vessel area	A1_raw_argmax_PctPos	D2 VCAN+ CAF, share of all cells	-0.207967070274794	0.00428835213011777	0.00968337577768528	187
+CPTAC	Vessels	Vessel area	A1_raw_argmax_PctPos	Grade	-0.0751920527037922	0.324084516282152	0.395684583832859	174
+CPTAC	Vessels	Vessel density	A2_object_density	T	0.178303891594699	0.0146256868572256	0.0284388355557165	187
+CPTAC	Vessels	Vessel density	A2_object_density	D	-0.311901974241996	1.38960791340438e-05	5.83635323629842e-05	187
+CPTAC	Vessels	Vessel density	A2_object_density	E10 tip-like EC, share of all cells	0.384536755988975	5.52331432997689e-08	3.62467502904733e-07	187
+CPTAC	Vessels	Vessel density	A2_object_density	D2 VCAN+ CAF, share of all cells	-0.220045951867988	0.00247742140875322	0.00591202836179746	187
+CPTAC	Vessels	Vessel density	A2_object_density	Grade	-0.257713691282646	0.000596607035758616	0.00175330116944339	174
+CPTAC	Vessels	Width, median	B1_width_P50	T	0.0555660854714253	0.450042796515791	0.526301729632113	187
+CPTAC	Vessels	Width, median	B1_width_P50	D	0.0216355640775544	0.768824763968547	0.799273269472251	187
+CPTAC	Vessels	Width, median	B1_width_P50	E10 tip-like EC, share of all cells	-0.0311523562140169	0.672114026460666	0.730596544830656	187
+CPTAC	Vessels	Width, median	B1_width_P50	D2 VCAN+ CAF, share of all cells	-0.0731002394720458	0.320096803088183	0.393101337125839	187
+CPTAC	Vessels	Width, median	B1_width_P50	Grade	0.288309206321579	0.00011436912373437	0.000369500245911043	174
+CPTAC	Vessels	Width, P90	B1_width_P90	T	0.0458510564497568	0.533200766912976	0.605254924603919	187
+CPTAC	Vessels	Width, P90	B1_width_P90	D	0.0600321174515423	0.414409288872709	0.497291146647251	187
+CPTAC	Vessels	Width, P90	B1_width_P90	E10 tip-like EC, share of all cells	-0.0927205558894748	0.206893519411982	0.282127526470885	187
+CPTAC	Vessels	Width, P90	B1_width_P90	D2 VCAN+ CAF, share of all cells	-0.0470990853256425	0.522102978567503	0.595878399452041	187
+CPTAC	Vessels	Width, P90	B1_width_P90	Grade	0.309265320260126	3.29086859900078e-05	0.000125651346507302	174
+CPTAC	Vessels	Size inequality	D2_object_area_Gini	T	-0.0788136930694159	0.283628734487516	0.354535918109395	187
+CPTAC	Vessels	Size inequality	D2_object_area_Gini	D	0.188044806741565	0.00995854539176164	0.0203038304103878	187
+CPTAC	Vessels	Size inequality	D2_object_area_Gini	E10 tip-like EC, share of all cells	-0.141368059047416	0.0536167040337632	0.0840261779633603	187
+CPTAC	Vessels	Size inequality	D2_object_area_Gini	D2 VCAN+ CAF, share of all cells	0.132596097027443	0.0704412507370403	0.10566187610556	187
+CPTAC	Vessels	Size inequality	D2_object_area_Gini	Grade	0.150440211436165	0.0475429946293073	0.0768002220934964	174
+CPTAC	Vessels	Spacing variability	E3_nearest_neighbor_CV	T	-0.245201385618843	0.000742994032558913	0.0021084965788834	186
+CPTAC	Vessels	Spacing variability	E3_nearest_neighbor_CV	D	0.297267458937288	3.78229910387423e-05	0.000134624205392134	186
+CPTAC	Vessels	Spacing variability	E3_nearest_neighbor_CV	E10 tip-like EC, share of all cells	-0.346860678169976	1.23407904310691e-06	6.02689765238256e-06	186
+CPTAC	Vessels	Spacing variability	E3_nearest_neighbor_CV	D2 VCAN+ CAF, share of all cells	0.343166316221345	1.62650323537302e-06	7.76285635064394e-06	186
+CPTAC	Vessels	Spacing variability	E3_nearest_neighbor_CV	Grade	0.11266963299535	0.138814636501609	0.198306623573728	174
+CPTAC	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	T	-0.310058010078519	6.60757668938405e-05	0.000227473951601746	160
+CPTAC	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	D	0.373338802296965	1.15997243501671e-06	5.79986217508356e-06	160
+CPTAC	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	E10 tip-like EC, share of all cells	-0.101464900972694	0.201716955787887	0.276866409904943	160
+CPTAC	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	D2 VCAN+ CAF, share of all cells	0.493759521856323	3.25630680979669e-11	4.27390268785816e-10	160
+CPTAC	Nest boundary	On fibrous stroma	nest_contact_stroma_fraction	Grade	0.0978736859789881	0.218223167497149	0.291890860983448	160
+CPTAC	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	T	0.205384975975624	0.00917659814114444	0.0192708560964033	160
+CPTAC	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	D	-0.416658853861479	4.24521764910201e-08	2.97165235437141e-07	160
+CPTAC	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	E10 tip-like EC, share of all cells	0.414813078635884	4.93586012579577e-08	3.34364718199069e-07	160
+CPTAC	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	D2 VCAN+ CAF, share of all cells	-0.422480370326966	2.62323256444107e-08	1.89958220183664e-07	160
+CPTAC	Nest boundary	On vessels only	nest_contact_vessel_only_fraction	Grade	-0.1799268916666	0.0228051436331521	0.0416441753301038	160

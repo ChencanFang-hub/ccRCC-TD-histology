@@ -1,0 +1,58 @@
+Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
+TCGA-KIRC	GDC · TCGA-KIRC	TCGA Research Network · PMID 23792563	RNA-seq and genomic profiles	518	Tumors after histology review	Program selection, RNA TD cutoff in M0, genomic correlates and paired slide analysis	1–7
+CPTAC-ccRCC	GDC · CPTAC-3	Clark et al. (2019) [40] and Li et al. (2023) [79]	RNA-seq and genomic profiles	189	Patients	Program selection, molecular correlates and paired slide analysis	1–7
+TRACERx Renal	https://doi.org/10.1158/2159-8290.CD-24-0499	Fernández-Sanromán et al. (2025) [34]	RNA-seq	75	Patients in RNA series	Program concordance and selection using relapse in 52 M0 patients	1, 5, S2
+ICGC	RECA-EU	Scelo et al. · PMID 25351205	Bulk RNA-seq	91	Patients	Microenvironment, regulatory and immune associations	2–4
+Sato cohort	E-MTAB-1980	Sato et al. · PMID 23797736	Expression array	101	RNA profiles	Survival analyses, including 99 patients in the overall survival model in Figure S2G	S2, S10
+Zhao cohort	GSE3538	Zhao et al. · PMID 16318415	Expression array · GPL3022, GPL3023, GPL3024, GPL3025, GPL3026, GPL3027, GPL3028, GPL3029, GPL3030, GPL3031	177	RNA profiles	Disease-specific survival and signature comparisons	S10
+GSE278174	GSE278174	Cotta et al. · PMID 41606069	RNA-seq · GPL16791	19	Patient pairs	Paired primary and metastatic tumors	2F, 2H
+GSE85258	GSE85258	Ho et al. · PMID 27993815	Expression array · GPL570	14	Patient pairs	Paired primary and metastatic tumors	2F, 2H
+GSE105261	GSE105261	Nam et al. · PMID 30131446	Expression array · GPL10558	35	Profiles	26 metastases and 9 primary tumors	2H
+GSE22541	GSE22541	Wuttig et al. · PMID 22213152	Expression array · GPL570	48	Profiles	24 metastases and 24 primary tumors	2H
+GSE207493	GSE207493	Yu et al. · PMID 36607615	Single-cell or single-nucleus ATAC-seq	19	Donors	HNF motif accessibility within donors	S7A
+GSE240822	GSE240822	Terekhanova et al. · PMID 37914932	Single-cell or single-nucleus ATAC-seq	23	Donors	HNF motif accessibility within donors	S7A
+TJ-RCC	Zenodo 8063124	Hu et al. · PMID 38361033	Single-cell or single-nucleus ATAC-seq	10	Donors	HNF motif accessibility within donors	S7A
+GSE297987	GSE297987	Isnard et al. · PMID 41990178	ChIP-seq	5	Profiles including input	HNF1B binding in mouse kidney	3G, S7C
+GSE297988	GSE297988	Isnard et al. · PMID 41990178	RNA-seq · GPL24247	8	Samples	Tubular Hnf1b deletion in mice	3D, 3G, S7
+Mouse tubules	GSE60685	Lovisa et al. · PMID 26236991	Expression array · GPL6887	6	Mice	Snai1 deletion after ureteral obstruction	3M
+Patient-derived xenografts	SRD3253	Chen et al. (2016) [31]	RNA-seq	8	Models	Vehicle-arm expression by PT2399 sensitivity	S8F
+Tubular epithelium	GSE118337	Pirklbauer et al. · PMID 30539648	Expression array · GPL13497	2	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE150042	Xing et al. · PMID 33713542	RNA-seq · GPL20795	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE20247	Hills et al. · PMID 20197308	Expression array · GPL6884	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE207291	GEO series record, GSE207291	RNA-seq · GPL24676	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE213258	Wang et al. · PMID 37418588	RNA-seq · GPL24676	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE240748	Yuan et al. · PMID 40758676	RNA-seq · GPL29480	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE242695	De Chiara et al. · PMID 37642236	RNA-seq · GPL18573	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE254782	GEO series record, GSE254782	RNA-seq · GPL18573	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE269418	GEO series record, GSE269418	RNA-seq · GPL34281	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE280100	GEO series record, GSE280100	RNA-seq · GPL11154	2	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE296844	Pan et al. · PMID 41611995	RNA-seq · GPL16791	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+Tubular epithelium	GSE23338 and GSE29660	Brennan et al. · PMID 22266139	Expression array · GPL571 / RNA-seq · GPL9052	3	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
+EPAS1	E-MTAB-1802	Messai et al. · ArrayExpress	Expression array · A-MEXP-2104	8	Distinct profile IDs	2 of 2 contrasts shown	3C
+EPAS1	GSE102097	Yao et al. · PMID 28893800	RNA-seq · GPL11154	2	Distinct profile IDs	One contrast shown	3C
+PBRM1	GSE102806	GEO series record, GSE102806	RNA-seq · GPL11154	10	Distinct profile IDs	6 of 6 contrasts shown	3C
+PBRM1	GSE108229	Liao et al. · PMID 30355451	Expression array · GPL10904	12	Distinct profile IDs	2 of 2 contrasts shown	3C
+EPAS1	GSE115389	Zou et al. · PMID 30962421	RNA-seq · GPL20301	5	Distinct profile IDs	3 of 3 contrasts shown	3C
+HNF4A	GSE147393	GEO series record, GSE147393	RNA-seq · GPL24676	3	Distinct profile IDs	1 of 3 contrasts shown	3C
+EPAS1	GSE149005	Hong et al. · PMID 32461361	RNA-seq · GPL16791	9	Distinct profile IDs	2 of 2 contrasts shown	3C
+PBRM1	GSE152734	Yao et al. · PMID 37095322	RNA-seq · GPL11154, GPL20795, GPL24676	14	Distinct profile IDs	3 of 3 contrasts shown	3C
+EPAS1	GSE153711	Arnaiz et al. · PMID 34353313	RNA-seq · GPL24676	6	Distinct profile IDs	One contrast shown	3C
+HNF1B	GSE163000	Patel et al. · PMID 35676472	RNA-seq · GPL20301	24	Distinct profile IDs	4 of 4 contrasts shown. HNF1B target signature and receptor expression	3C, 3G, 3M, S8
+EPAS1	GSE16622	Bertout et al. · PMID 19706526	Expression array · GPL6244	8	Distinct profile IDs	One contrast shown	3C
+PBRM1	GSE196129	Schoenfeld et al. · PMID 35412614	RNA-seq · GPL18573	18	Distinct profile IDs	4 of 4 contrasts shown	3C
+HNF1B	GSE196785	Tholen et al. · PMID 36546837	RNA-seq · GPL13112, GPL19057	6	Distinct profile IDs	One contrast shown	3C
+PBRM1	GSE199825	Brooks et al. · PMID 36261012	RNA-seq · GPL18573	15	Distinct profile IDs	3 of 3 contrasts shown	3C
+PBRM1	GSE222245	Yao et al. · PMID 37095322	RNA-seq · GPL24676	20	Distinct profile IDs	4 of 4 contrasts shown	3C
+PBRM1	GSE22316	Varela et al. · PMID 21248752	Expression array · GPL10175	6	Distinct profile IDs	3 of 3 contrasts shown	3C
+HNF4A and HNF4G	GSE226439	Yoshimura et al. · PMID 37488681	RNA-seq · GPL24676	24	Distinct profile IDs	3 of 3 contrasts shown. HNF4 target signatures	3C, 3D, S7
+HNF1B	GSE245071	Bagattin et al. · PMID 39388351	RNA-seq · GPL18573	6	Distinct profile IDs	One contrast shown	3C, 3G, 3M, S8
+EPAS1	GSE256000	Naas et al. · PMID 41714613	RNA-seq · GPL24676, GPL34284	16	Distinct profile IDs	4 of 4 contrasts shown	3C
+EPAS1	GSE259401	Wang et al. · PMID 40501957 (preprint)	RNA-seq · GPL24676	4	Distinct profile IDs	One contrast shown	3C
+EPAS1	GSE269819	Lombardi et al. · PMID 39792555	RNA-seq · GPL30173	6	Distinct profile IDs	One contrast shown	3C
+HNF4A	GSE291740	Chung et al. · PMID 40327839	RNA-seq · GPL19057	6	Distinct profile IDs	One contrast shown	3C
+EPAS1	GSE295181	GEO series record, GSE295181	RNA-seq · GPL20301	6	Distinct profile IDs	One contrast shown	3C
+EPAS1	GSE328454	GEO series record, GSE328454	RNA-seq · GPL24676	6	Distinct profile IDs	One contrast shown	3C
+HNF4A	GSE336441	Nosrati et al. · PMID 42779854 (preprint)	RNA-seq · GPL34290, GPL34475	8	Distinct profile IDs	One contrast shown	3C
+HNF4A	GSE349911	GEO series record, GSE349911	RNA-seq · GPL34328	8	Distinct profile IDs	One contrast shown	3C
+EPAS1	GSE72959	GEO series record, GSE72959	Expression array · GPL6244	4	Distinct profile IDs	2 of 2 contrasts shown	3C
+PBRM1	GSE76199	Chowdhury et al. · PMID 27100670	RNA-seq · GPL11154	6	Distinct profile IDs	One contrast compiled and omitted from Figure 3C	Table S3 only

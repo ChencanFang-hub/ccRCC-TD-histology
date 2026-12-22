@@ -1,0 +1,5 @@
+Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
+JAVELIN Renal 101	https://doi.org/10.1038/s41591-020-1044-8	Motzer et al. (2020) [13]	Bulk RNA-seq	726	Patients	Program selection, niche and immune analyses, and treatment interactions	1–4, S2, S4, S8–S9
+Sunitinib cohort	E-MTAB-3267	Beuselinck et al. · PMID 25583177	Expression array	53	Patients	Program selection and molecular associations	1, 3, 4, S2, S8
+CheckMate 009/010/025	https://doi.org/10.1038/s41591-020-0839-y	Braun et al. (2020) [24]	Bulk RNA-seq	311	Patients	Niche and immune analyses. Biopsy comparison included 84 metastatic and 225 primary profiles.	2–4, S4, S8–S9
+CheckMate 025	https://doi.org/10.1038/s41591-020-0839-y	Braun et al. (2020) [24]	Bulk RNA-seq and genomic profiles	250	Patients	Program selection and treatment interactions	1, 4, S2, S9

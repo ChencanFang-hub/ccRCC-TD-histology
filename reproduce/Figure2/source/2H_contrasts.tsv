@@ -1,0 +1,36 @@
+readout	comparison	column_label	column_key	HL_effect	P	signed_minus_log10P	stars	readout_unit
+T	Front vs interior	Li 2022	front	-0.9500229031614708	0.015625	-1.806179973983887	*	program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	Single cell	sc	-0.0752950278191483	0.0326927507155707	-1.485548537041671	*	program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	GSE278174	GSE278174	-0.9031193989260728	0.0033416748046875	-2.476035815783581	**	program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	GSE85258	GSE85258	-0.685166195780961	0.0030517578125	-2.515449934959718	**	program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	CheckMate	Braun	-0.2457266510351729	0.0601369303609912	-1.220858743866139		program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	GSE105261	GSE105261	0.0310379394536033	0.896815067416389	0.04729710375739243		program score (bulk z; single-cell usage); TD = D - T
+T	Metastasis vs primary	GSE22541	GSE22541	-0.7718995769947519	0.004823306699763	-2.31665512170247	**	program score (bulk z; single-cell usage); TD = D - T
+D	Front vs interior	Li 2022	front	-0.137363513041624	0.578125	-0.2379782499168922		program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	Single cell	sc	0.0396106308531623	0.0641611782758841	1.192727669131376		program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	GSE278174	GSE278174	0.108571401237474	0.541217803955078	0.2666279252446547		program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	GSE85258	GSE85258	0.7770102574686019	0.0245361328125	1.610193886211267	*	program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	CheckMate	Braun	0.0024282554439964	0.989152512420828	0.004736741571393126		program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	GSE105261	GSE105261	0.450433292558375	0.254716852865122	0.5939423198020154		program score (bulk z; single-cell usage); TD = D - T
+D	Metastasis vs primary	GSE22541	GSE22541	0.717122872232785	0.0205148696492044	1.687931238180914	*	program score (bulk z; single-cell usage); TD = D - T
+TD	Front vs interior	Li 2022	front	0.718267035388198	0.015625	1.806179973983887	*	program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	Single cell	sc	0.135843842269011	0.0078180502736632	2.106901541181296	**	program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	GSE278174	GSE278174	1.06769552149501	0.0033416748046875	2.476035815783581	**	program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	GSE85258	GSE85258	1.61610002121629	0.008544921875	2.068291903617499	**	program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	CheckMate	Braun	0.24373360404614	0.242021813277273	0.6161454895607925		program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	GSE105261	GSE105261	0.3943409769153929	0.6164244401370619	0.2101201506053985		program score (bulk z; single-cell usage); TD = D - T
+TD	Metastasis vs primary	GSE22541	GSE22541	1.61719226769104	0.0072238515443577	2.141231187684687	**	program score (bulk z; single-cell usage); TD = D - T
+E10	Front vs interior	Li 2022	front					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	Single cell	sc	-0.0584438589391233	0.297427019900556	-0.5266195803309459		share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	GSE278174	GSE278174	-0.0008862079479262	0.418041229248047	-0.3787808838902265		share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	GSE85258	GSE85258	-0.170643281880876	0.090576171875	-1.042986038352729		share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	CheckMate	Braun	-0.0520387858430485	0.0749058482894847	-1.125484273345949		share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	GSE105261	GSE105261					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+E10	Metastasis vs primary	GSE22541	GSE22541					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Front vs interior	Li 2022	front					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	Single cell	sc	0.619508389985889	1.25406245096269e-06	5.901680835568182	***	share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	GSE278174	GSE278174	0.316854951573361	9.5367431640625e-05	4.020599913279624	***	share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	GSE85258	GSE85258	0.244515675550387	0.0052490234375	2.279921488052169	**	share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	CheckMate	Braun	0.0512721487889056	0.131999520765811	0.8794276455300716		share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	GSE105261	GSE105261					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts
+D2	Metastasis vs primary	GSE22541	GSE22541					share within compartment (fraction): E10 of endothelial cells; D2 of fibroblasts

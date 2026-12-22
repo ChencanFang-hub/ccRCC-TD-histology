@@ -1,0 +1,23 @@
+cohort	readout	against	statistic	rho	P	n	FDR
+TCGA	nest_contact_stroma_fraction	RNA_TD	Spearman rho	0.393351185977851	9.89193492894929e-19	467	3.10889383481263e-18
+TCGA	nest_contact_stroma_fraction	HE_TD	Spearman rho	0.580289653030461	2.21107738563851e-43	467	2.43218512420237e-42
+TCGA	nest_contact_stroma_fraction	D2_all_cells	Spearman rho	0.347774275272414	1.00849768636616e-14	467	2.21869491000555e-14
+TCGA	nest_contact_stroma_fraction	RNA_TD	partial Spearman rho given DLAngio_area_fraction + DLAngio_objects_mm2	0.281096980892613	6.8263944551138e-10	467	1.00120452008336e-09
+CPTAC	nest_contact_stroma_fraction	RNA_TD	Spearman rho	0.40033692722372	1.56071450803387e-07	160	1.90753995426362e-07
+CPTAC	nest_contact_stroma_fraction	HE_TD	Spearman rho	0.418446033048166	3.66555041305973e-08	160	4.74365347572435e-08
+CPTAC	nest_contact_stroma_fraction	D2_all_cells	Spearman rho	0.493759521856323	3.25630680979669e-11	160	5.11705355825195e-11
+CPTAC	nest_contact_stroma_fraction	RNA_TD	partial Spearman rho given DLAngio_area_fraction + DLAngio_objects_mm2	0.368122641810505	1.9486799661277e-06	160	2.14354796274047e-06
+Korean	nest_contact_stroma_fraction	HE_TD	Spearman rho	0.560356972937204	4.79962150822788e-25	286	2.63979182952533e-24
+Scottish	nest_contact_stroma_fraction	HE_TD	Spearman rho	0.322483477948118	0.000391179523169346	117	0.000409807119510744
+SORCE	nest_contact_stroma_fraction	HE_TD	Spearman rho	0.413339815360925	1.70495386097107e-16	365	4.68862311767045e-16
+TCGA	nest_contact_vessel_only_fraction	RNA_TD	Spearman rho	-0.446326245767479	3.04168102303904e-24	467	1.33833965013718e-23
+TCGA	nest_contact_vessel_only_fraction	HE_TD	Spearman rho	-0.637734707723036	1.11515175269745e-54	467	2.45333385593439e-53
+TCGA	nest_contact_vessel_only_fraction	D2_all_cells	Spearman rho	-0.312714424375929	4.71659630237002e-12	467	8.6470932210117e-12
+TCGA	nest_contact_vessel_only_fraction	RNA_TD	partial Spearman rho given DLAngio_area_fraction + DLAngio_objects_mm2	-0.31540808499871	3.3645270689702e-12	467	6.72905413794041e-12
+CPTAC	nest_contact_vessel_only_fraction	RNA_TD	Spearman rho	-0.368879643736083	1.58837950849254e-06	160	1.83917627299136e-06
+CPTAC	nest_contact_vessel_only_fraction	HE_TD	Spearman rho	-0.567403023555608	5.15654978494187e-15	160	1.26048994743024e-14
+CPTAC	nest_contact_vessel_only_fraction	D2_all_cells	Spearman rho	-0.422480370326966	2.62323256444107e-08	160	3.60694477610647e-08
+CPTAC	nest_contact_vessel_only_fraction	RNA_TD	partial Spearman rho given DLAngio_area_fraction + DLAngio_objects_mm2	-0.276281289485094	0.000441620391293444	160	0.000441620391293444
+Korean	nest_contact_vessel_only_fraction	HE_TD	Spearman rho	-0.644827059974685	5.18660523917391e-35	286	3.80351050872754e-34
+Scottish	nest_contact_vessel_only_fraction	HE_TD	Spearman rho	-0.579905288555201	7.31131122571699e-12	117	1.23729882281364e-11
+SORCE	nest_contact_vessel_only_fraction	HE_TD	Spearman rho	-0.473495087889878	8.55413022644649e-22	365	3.13651441636371e-21

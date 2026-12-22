@@ -1,0 +1,2 @@
+n_family	n_contrasts	n_matching_keys	n_random	real_family_median	n_null_le_real	P_lower_empirical	null_q025	null_median	null_q975	max_abs_contrast_reproduction_error	max_abs_public_ULM_probe_error	wall_seconds
+11	15	13	1000	-2.27163510914043	0	0.000999000999000999	-0.460559085226636	-0.261044858386368	-0.0934774458085338	7.7715611723761e-15	0	35.357

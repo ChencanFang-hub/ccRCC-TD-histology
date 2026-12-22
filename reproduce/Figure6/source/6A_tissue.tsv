@@ -1,0 +1,25 @@
+cluster	n_sampled_tiles	n_slides	n_RGB_tiles	review_tissue_label	pool_group
+1	687	48	4	tumor	tumor_broad
+2	443	52	4	background	exclude
+3	1003	44	4	tumor	tumor_strict
+4	154	7	4	background	exclude
+5	253	21	4	stroma	stroma
+6	747	32	4	tumor	tumor_strict
+7	521	29	4	blur	normal_or_mixed
+8	208	3	3	tumor	tumor_strict
+9	725	21	4	tumor	tumor_strict
+10	260	19	4	necrosis	exclude
+11	638	62	4	tumor	tumor_broad
+12	382	19	4	background	exclude
+13	574	29	4	tumor	tumor_strict
+14	698	30	4	tumor	tumor_strict
+15	411	52	4	stroma	stroma
+16	393	10	4	tumor	tumor_strict
+17	370	40	4	hemorrhage	exclude
+18	122	1	1	tumor	tumor_broad
+19	232	2	2	blur	exclude
+20	112	5	4	tumor	tumor_strict
+21	417	51	4	stroma	stroma
+22	389	39	4	normal kidney	normal_or_mixed
+23	327	42	4	stroma	stroma
+24	174	16	4	normal kidney	normal_or_mixed

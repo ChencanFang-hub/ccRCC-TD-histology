@@ -1,0 +1,7 @@
+context_id	direction	clinical_baseline	n	events	delta_C	LRT_P
+TCGA__all__M0__PFI	add_TD_to_comparator	False	409	85	0.0549979927739863	2.2866105732048e-06
+TCGA__all__M0__PFI	add_comparator_to_TD	False	409	85	0.0115973058566394	0.012658911777607
+cptac_I_III_relapse	add_TD_to_comparator	False	168	36	0.0266934557979334	0.0785766224043589
+cptac_I_III_relapse	add_comparator_to_TD	False	168	36	0.0235361653272101	0.474911979817605
+TRACERx_M0_primary_PFS	add_TD_to_comparator	False	52	10	0.1225	0.0178363011176421
+TRACERx_M0_primary_PFS	add_comparator_to_TD	False	52	10	0.005	0.662723398884228
