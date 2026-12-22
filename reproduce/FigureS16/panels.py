@@ -5,10 +5,13 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from plot import render, heat, pd, np, BLUE, RED
+from Figure7.panels import mechanism_plot
 
 
 def custom(k, d, page, save, report):
-    if k == "7B":
+    if k == "S16D":
+        mechanism_plot(k, d, page, save)
+    elif k == "7B":
         for cohort, a in d.groupby("cohort"):
             z = a.filter(regex="_fraction$").corrwith(a.RNA_TD, method="spearman")
             report.extend(
@@ -42,7 +45,7 @@ PANELS = [
     ("S16A_vessels", "points", "rho", "cohort"),
     ("S16B_fields", "scatter", "window_HE_per_mm2 window_CD105_per_mm2", ""),
     ("S16C_staining", "points", "rho CI95_low CI95_high", ""),
-    ("S16D_mechanisms", "points", "rho CI95_low CI95_high", "cohort"),
+    ("S16D_mechanisms", "custom", "", ""),
     ("S16E_example", "custom", "", ""),
 ]
 

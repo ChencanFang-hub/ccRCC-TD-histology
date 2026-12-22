@@ -1,8 +1,8 @@
 Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
 TCGA-KIRC	GDC and IDC · TCGA-KIRC	TCGA Research Network · PMID 23792563	H&E · Aperio	495	Patients paired with RNA	Slide model training and out-of-fold evaluation	6, 7, S11–S12, S15–S17
 TCGA-KIRC	GDC and IDC · TCGA-KIRC	TCGA Research Network · PMID 23792563	H&E · Aperio	393	Relapse analysis patients	M0 cutoff selection and evaluation	6, 7, S12–S17
-CPTAC-ccRCC	IDC · CPTAC-CCRCC	Clark et al. (2019) [40] and Li et al. (2023) [79]	H&E · Aperio	189	Patients paired with RNA	Frozen slide model and RNA or protein concordance	6, 7, S11–S12, S15–S17
-CPTAC-ccRCC	IDC · CPTAC-CCRCC	Clark et al. (2019) [40] and Li et al. (2023) [79]	H&E · Aperio	168	Relapse analysis patients	External evaluation with the TCGA cutoff	6, 7, S12–S17
+CPTAC-ccRCC	IDC · CPTAC-CCRCC	Clark et al. (2019) [40] and Li et al. (2023) [80]	H&E · Aperio	189	Patients paired with RNA	Frozen slide model and RNA or protein concordance	6, 7, S11–S12, S15–S17
+CPTAC-ccRCC	IDC · CPTAC-CCRCC	Clark et al. (2019) [40] and Li et al. (2023) [80]	H&E · Aperio	168	Relapse analysis patients	External evaluation with the TCGA cutoff	6, 7, S12–S17
 SORCE	S-BIAD2453	Eisen et al. (2020) [19] and Abdullah et al. (2026) [26]	H&E · Zeiss	379	Relapse analysis patients	Independent validation and transfer simulation	6, 7, S12–S14
 Korean	S-BIAD2452	Abdullah et al. (2026) [26]	H&E · Zeiss	300	Relapse analysis patients	Independent validation and transfer simulation	6, 7, S12–S14, S16
 Scottish	S-BIAD2454	Abdullah et al. (2026) [26]	H&E · Zeiss	120	Relapse analysis patients	Independent validation and transfer simulation	6, 7, S12–S14

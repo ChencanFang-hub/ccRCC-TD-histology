@@ -85,6 +85,80 @@ def map_cells(ax, d, x, y, z):
     ax.set_axis_off()
 
 
+# Fields identifying estimates within each panel and stratum. Prefer reader-facing
+# labels over internal feature codes. Source row numbers count data rows from 1.
+LABEL_FIELDS = {
+    "3F_tissue": "cohort layer",
+    "3L_sections": "n",
+    "5C_increment": "context_id direction",
+    "6G_periods": "population scenario exposure adjustment",
+    "6G_independent": "window contrast",
+    "6H_increments": "scope base_readout added_readout",
+    "6I_increment": "scope metric base_model model",
+    "7A_fields": "direction panel_position",
+    "7C_nuclei": "measure",
+    "7E_vessels": "label readout",
+    "7F_borders": "readout against statistic",
+    "S1C_integration": "type",
+    "S2F_agreement": "readout reference",
+    "S4B_states": "paper_code compartment",
+    "S8D_matched": "study_family",
+    "S8G_cells": "program_x program_y model",
+    "S8G_patients": "program_x program_y model",
+    "S9C_contrasts": "endpoint quadrant n",
+    "S9D_phenotype": "readout IF_readout",
+    "S10A_survival": "context model",
+    "S10B_ranking": "context score_id",
+    "S10C_joint": "context classifier",
+    "S11B_folds": "outer_fold",
+    "S11E_within": "scope analysis x y purity_adjustment",
+    "S12D_interactions": "scope TD_form reading",
+    "S12E_increments": "scope base_readout added_readout",
+    "S12F_layers": "cohort exposure",
+    "S13D_increment": "scope comparison from to",
+    "S13F_concordance": "scope mode family model",
+    "S15A_tiles": "row end position",
+    "S15B_composition": "cohort",
+    "S15C_composition": "cohort",
+    "S15D_spatial": "morphology prep",
+    "S16A_vessels": "label readout",
+    "S17A_morphology": "readout target",
+    "S17B_residuals": "label column",
+    "S17B_models": "scope model_id",
+    "S17C_variance": "outcome groups",
+}
+
+
+def label_estimates(ax, shown, source, group):
+    if shown.empty:
+        return
+    default = ("cohort scope stratum term readout model window layer period target "
+               "gene feature label state metric TF ligand context adjustment "
+               "HE_readout quadrant cell")
+    fields = LABEL_FIELDS.get(source, default).split()
+    fields = [c for c in fields if c in shown and c != group
+              and (shown[c].nunique() > 1 or len(shown) == 1 or c == "cohort")]
+    rows = "#" + (shown.index + 1).astype(str)
+    names = pd.Series("", index=shown.index)
+    if fields:
+        values = shown[fields].astype("string").fillna("–")
+        for c in ("n", "outer_fold", "row", "position"):
+            if c in values:
+                values[c] = c.replace("_", " ") + " " + values[c]
+        names = values.agg(" · ".join, axis=1)
+    # Dense screens retain every point. Sample tick labels only, and show the
+    # original TSV data row for sparse labels, anonymous records and ties.
+    step = 1 if len(shown) <= 200 else int(np.ceil(len(shown) / 36))
+    ticks = np.arange(0, len(shown), step)
+    numbered = (step > 1) or not fields or names.duplicated().any()
+    if numbered:
+        names = (pd.Series(rows, index=shown.index) + "  " + names).str.strip()
+        ax.set_ylabel(f"{source}.tsv   ·   # = data row (1-based)", fontsize=7)
+    width = max(8, 4.8 + 0.051 * names.str.len().max())
+    ax.figure.set_size_inches(width, max(5.8, 1 + len(ticks) * 0.155))
+    ax.set_yticks(ticks, names.iloc[ticks], fontsize=6)
+
+
 def render(fig, requests, out, panel_fn=None):
     out.mkdir(exist_ok=True, parents=True)
     report = []
@@ -176,23 +250,47 @@ def render(fig, requests, out, panel_fn=None):
                         xlabel="Months", ylabel="Survival probability", ylim=(0, 1.02)
                     )
                     ax.legend(frameon=False)
-                elif mode == "scatter":
-                    a = a[cols].dropna()
+                elif mode in ("scatter", "residuals"):
                     x, y = cols
-                    ax.scatter(
-                        a[x], a[y], s=8, alpha=0.6, edgecolors="none", rasterized=True
-                    )
-                    if len(a) > 2 and min(a.nunique()) > 1:
-                        r = stats.spearmanr(a[x], a[y]).statistic
+                    a = a.dropna(subset=cols)
+                    style = dict(s=8, alpha=0.6, edgecolors="none", rasterized=True)
+                    if k == "4E":
+                        lo, hi = np.percentile(a.TD_mean, [2, 98])
+                        style.update(s=25, alpha=1, edgecolors="#555555", linewidths=0.3)
+                        pts = ax.scatter(a[x], a[y], c=a.TD_mean, cmap="RdBu_r",
+                                         vmin=lo, vmax=hi, **style)
+                        f.colorbar(pts, ax=ax, label="TD", shrink=0.65)
+                        if mode == "residuals":
+                            ax.set(xlabel="Tumor TGF-β response (TD-adjusted residual)",
+                                   ylabel="CD8 TGF-β response (TD-adjusted residual)")
+                        else:
+                            ax.set(xlabel="CD8 TGF-β response", ylabel="CD8 cytotoxicity")
+                    else:
+                        ax.scatter(a[x], a[y], **style)
+                        if k == "3J":
+                            ax.set(xlabel="TGFBR2 expression (rank residual)",
+                                   ylabel="TGF-β response (rank residual)")
+                        else:
+                            ax.set(xlabel=x, ylabel=y)
+                    if k in ("3J", "4E"):
+                        ax.margins(y=0.12)
+                    if len(a) > 2 and min(a[cols].nunique()) > 1:
+                        # For 3J and 4E the transformations and adjustment precede
+                        # this step. Ranking the residuals again changes the estimate.
+                        if mode == "residuals":
+                            r = stats.pearsonr(a[x], a[y]).statistic
+                            label, statistic = "Pearson r (residuals)", "Pearson_r"
+                        else:
+                            r = stats.spearmanr(a[x], a[y]).statistic
+                            label, statistic = "Spearman ρ", "Spearman_rho"
                         ax.text(
                             0.03,
                             0.98,
-                            f"Spearman ρ = {r:.3f}   n = {len(a)}",
+                            f"{label} = {r:.3f}   n = {len(a)}",
                             va="top",
                             transform=ax.transAxes,
                         )
-                        report.append((k, name, y, "Spearman_rho", len(a), r))
-                    ax.set(xlabel=x, ylabel=y)
+                        report.append((k, name, y, statistic, len(a), r))
                 elif mode == "pairs":
                     a = a[cols].dropna()
                     ax.plot([0, 1], a.T, color="#91999b", lw=0.6, alpha=0.55)
@@ -274,48 +372,7 @@ def render(fig, requests, out, panel_fn=None):
                         ax.axvline(1, c=".6", lw=0.6)
                     elif "rho" in point or "delta" in point:
                         ax.axvline(0, c=".6", lw=0.6)
-                    labels = [
-                        c
-                        for c in [
-                            "cohort",
-                            "scope",
-                            "stratum",
-                            "term",
-                            "readout",
-                            "model",
-                            "window",
-                            "layer",
-                            "period",
-                            "target",
-                            "keynote564",
-                            "vessel_half",
-                            "TD_group",
-                            "gene",
-                            "feature",
-                            "label",
-                            "state",
-                            "pathway",
-                            "metric",
-                            "TF",
-                            "ligand",
-                            "effect",
-                            "context",
-                            "mode",
-                            "comparison",
-                            "arm",
-                            "cell",
-                            "adjustment",
-                            "HE_readout",
-                            "condition",
-                            "quadrant",
-                        ]
-                        if c in shown and c != group and shown[c].nunique() > 1
-                    ]
-                    if 0 < len(y) <= 35 and labels:
-                        names = shown[labels[:4]].astype(str).agg(" · ".join, axis=1)
-                        ax.set_yticks(y, [s[:48] for s in names], fontsize=6)
-                    else:
-                        ax.set_ylabel("Source row")
+                    label_estimates(ax, shown, actual, group)
                     ax.set_xlabel(point)
                     ax.invert_yaxis()
                 save(f)

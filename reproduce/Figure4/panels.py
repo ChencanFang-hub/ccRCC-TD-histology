@@ -23,7 +23,8 @@ PANELS = [
     ("4B_survival", "km", "", "cohort"),
     ("4C_composition", "scatter", "TD y", "panel"),
     ("4D_states", "grid", "program layer rho", ""),
-    ("4E_response", "scatter", "tumor_resid cd8_resid", ""),
+    ("4E_response", "scatter", "TGFb_restricted cytotoxicity", ""),
+    ("4E_response", "residuals", "tumor_resid cd8_resid", ""),
     ("4F_checkpoints", "custom", "", ""),
     ("4G_rna", "scatter", "TD_mean pseudobulk_log1pCP10k", "compartment"),
 ]

@@ -1,6 +1,6 @@
 Dataset	Accession or release	Original study	Platform	n	Unit	Study role	Figures
 TCGA-KIRC	GDC · TCGA-KIRC	TCGA Research Network · PMID 23792563	RNA-seq and genomic profiles	518	Tumors after histology review	Program selection, RNA TD cutoff in M0, genomic correlates and paired slide analysis	1–7
-CPTAC-ccRCC	GDC · CPTAC-3	Clark et al. (2019) [40] and Li et al. (2023) [79]	RNA-seq and genomic profiles	189	Patients	Program selection, molecular correlates and paired slide analysis	1–7
+CPTAC-ccRCC	GDC · CPTAC-3	Clark et al. (2019) [40] and Li et al. (2023) [80]	RNA-seq and genomic profiles	189	Patients	Program selection, molecular correlates and paired slide analysis	1–7
 TRACERx Renal	https://doi.org/10.1158/2159-8290.CD-24-0499	Fernández-Sanromán et al. (2025) [34]	RNA-seq	75	Patients in RNA series	Program concordance and selection using relapse in 52 M0 patients	1, 5, S2
 ICGC	RECA-EU	Scelo et al. · PMID 25351205	Bulk RNA-seq	91	Patients	Microenvironment, regulatory and immune associations	2–4
 Sato cohort	E-MTAB-1980	Sato et al. · PMID 23797736	Expression array	101	RNA profiles	Survival analyses, including 99 patients in the overall survival model in Figure S2G	S2, S10
@@ -15,7 +15,7 @@ TJ-RCC	Zenodo 8063124	Hu et al. · PMID 38361033	Single-cell or single-nucleus A
 GSE297987	GSE297987	Isnard et al. · PMID 41990178	ChIP-seq	5	Profiles including input	HNF1B binding in mouse kidney	3G, S7C
 GSE297988	GSE297988	Isnard et al. · PMID 41990178	RNA-seq · GPL24247	8	Samples	Tubular Hnf1b deletion in mice	3D, 3G, S7
 Mouse tubules	GSE60685	Lovisa et al. · PMID 26236991	Expression array · GPL6887	6	Mice	Snai1 deletion after ureteral obstruction	3M
-Patient-derived xenografts	SRD3253	Chen et al. (2016) [31]	RNA-seq	8	Models	Vehicle-arm expression by PT2399 sensitivity	S8F
+Patient-derived xenografts	SRP073253	Chen et al. (2016) [31]	RNA-seq	8	Models	Vehicle-arm expression by PT2399 sensitivity	S8F
 Tubular epithelium	GSE118337	Pirklbauer et al. · PMID 30539648	Expression array · GPL13497	2	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
 Tubular epithelium	GSE150042	Xing et al. · PMID 33713542	RNA-seq · GPL20795	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
 Tubular epithelium	GSE20247	Hills et al. · PMID 20197308	Expression array · GPL6884	1	Treatment contrasts	TGF-β1 response averaged within study	3M, S8
